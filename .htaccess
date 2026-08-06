@@ -2,13 +2,22 @@ DirectoryIndex index.html
 
 ErrorDocument 404 /404.html
 
-Redirect 302 /features /features.html
-Redirect 302 /compare /compare.html
-Redirect 302 /solutions /solutions.html
-Redirect 302 /try /try.html
-Redirect 302 /report /report.html
-Redirect 302 /sitemap /sitemap.html
-Redirect 302 /support /support.html
+# Keep one public URL for every document: extensionless paths and directory
+# indexes are canonical, while the actual .html files remain the source files.
+RewriteEngine On
+
+# Redirect /index.html and /ru/index.html to their directory URLs.
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html(?:[?\s]) [NC]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+
+# Redirect direct requests for .html documents to clean URLs.
+RewriteCond %{THE_REQUEST} \s/+(.+)\.html(?:[?\s]) [NC]
+RewriteRule ^(.+)\.html$ /$1 [R=301,L]
+
+# Internally serve the corresponding .html file for a clean URL.
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
 
 #AddType text/html .html
 #AddHandler server-parsed .html

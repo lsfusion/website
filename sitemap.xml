@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lsfusion.org/</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/features</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/features" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/features" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/features" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/compare</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/compare" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/compare" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/compare" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/solutions</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/solutions" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/solutions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/solutions" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/support</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/support" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/support" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/try</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/try" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/try" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/try" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/features</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/features" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/features" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/features" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/compare</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/compare" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/compare" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/compare" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/solutions</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/solutions" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/solutions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/solutions" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/support</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/support" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/support" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/try</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/try" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/try" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/try" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/ed_materials</loc>
+    <lastmod>2026-08-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/ed_materials" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/ru/ed_materials" />
+  </url>
+</urlset>
