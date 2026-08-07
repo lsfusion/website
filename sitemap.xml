@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lsfusion.org/</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-08-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/" />
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://lsfusion.org/solutions</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-08-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/solutions" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/solutions" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/solutions" />
@@ -45,10 +45,17 @@
   </url>
   <url>
     <loc>https://lsfusion.org/code-first-low-code-platform</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-08-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/code-first-low-code-platform" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/code-first-low-code-platform" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/code-first-low-code-platform" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/erp-application-development-platform</loc>
+    <lastmod>2026-08-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/erp-application-development-platform" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/platforma-razrabotki-erp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/erp-application-development-platform" />
   </url>
   <url>
     <loc>https://lsfusion.org/ru/</loc>
@@ -77,7 +84,7 @@
   </url>
   <url>
     <loc>https://lsfusion.org/ru/solutions</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-08-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/solutions" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/solutions" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/solutions" />
@@ -98,10 +105,17 @@
   </url>
   <url>
     <loc>https://lsfusion.org/ru/code-first-low-code-platform</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-08-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/code-first-low-code-platform" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/code-first-low-code-platform" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/code-first-low-code-platform" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/platforma-razrabotki-erp</loc>
+    <lastmod>2026-08-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/erp-application-development-platform" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/platforma-razrabotki-erp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/erp-application-development-platform" />
   </url>
   <url>
     <loc>https://lsfusion.org/ru/ed_materials</loc>
