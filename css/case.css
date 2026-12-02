@@ -1590,6 +1590,11 @@ html:has(> body.case-page) {
   .case-trust-row li {
     padding: 0 13px;
   }
+
+  /* the board is narrow beside its text here: room above and below the circle for cards of three lines */
+  .case-flow-core {
+    margin: 96px auto;
+  }
 }
 
 @media (max-width: 900px) {
