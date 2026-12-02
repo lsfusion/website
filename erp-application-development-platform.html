@@ -33,7 +33,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ERP Application Development Platform | lsFusion" />
-    <meta name="twitter:description" content="Build custom ERP systems with declarative logic, automatic SQL generation and full control over the source code." />
+    <meta name="twitter:description" content="Develop custom ERP systems in a declarative, open-source platform built for complex business logic and data." />
     <meta name="twitter:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
     <meta name="twitter:image:alt" content="lsFusion — open-source platform for business applications" />
 
@@ -42,7 +42,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
 
     <link href="/css/app.css" rel="stylesheet" type="text/css" />
-    <link href="/css/landing.css" rel="stylesheet" type="text/css" />
+    <link href="/css/case.css" rel="stylesheet" type="text/css" />
 
     <link rel="apple-touch-icon" sizes="180x180" href="/imgs/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon/favicon_32x32.png">
@@ -55,23 +55,40 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@graph": [
         {
           "@type": "BreadcrumbList",
+          "@id": "https://lsfusion.org/erp-application-development-platform#breadcrumb",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "lsFusion", "item": "https://lsfusion.org/" },
-            { "@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://lsfusion.org/solutions" },
-            { "@type": "ListItem", "position": 3, "name": "ERP application development platform", "item": "https://lsfusion.org/erp-application-development-platform" }
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "lsFusion",
+              "item": "https://lsfusion.org/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "ERP application development platform",
+              "item": "https://lsfusion.org/erp-application-development-platform"
+            }
           ]
         },
         {
-          "@type": "WebPage",
+          "@type": [
+            "WebPage",
+            "FAQPage"
+          ],
           "@id": "https://lsfusion.org/erp-application-development-platform#webpage",
           "url": "https://lsfusion.org/erp-application-development-platform",
           "name": "ERP Application Development Platform | lsFusion",
-          "description": "Build custom ERP software on an open-source platform for data, business logic and user interfaces.",
+          "description": "Build custom ERP software with lsFusion: one model for data, business logic and UI, automatic SQL generation, open source code and Java integration.",
           "inLanguage": "en",
+          "breadcrumb": {
+            "@id": "https://lsfusion.org/erp-application-development-platform#breadcrumb"
+          },
           "about": {
             "@type": "SoftwareApplication",
             "name": "lsFusion",
             "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Windows, Linux, macOS",
             "license": "https://opensource.org/license/lgpl-3-0",
             "url": "https://lsfusion.org/",
             "sameAs": [
@@ -79,34 +96,46 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               "https://docs.lsfusion.org/"
             ]
           },
-          "mentions": {
-            "@type": "SoftwareApplication",
-            "name": "MyCompany",
-            "url": "https://mycompany.lsfusion.org/"
-          }
-        },
-        {
-          "@type": "FAQPage",
           "mainEntity": [
             {
               "@type": "Question",
               "name": "Is lsFusion a ready-to-use ERP?",
-              "acceptedAnswer": { "@type": "Answer", "text": "No. lsFusion is a platform for building business applications. Ready solutions such as MyCompany are separate applications built on it." }
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. lsFusion is a platform for building business applications. Ready solutions such as MyCompany are separate applications built on it."
+              }
             },
             {
               "@type": "Question",
               "name": "Do ERP developers have to write SQL?",
-              "acceptedAnswer": { "@type": "Answer", "text": "For normal application logic, developers work in the lsFusion language and the platform generates and optimizes SQL. Low-level SQL mechanisms remain available for specialized integration and extension cases." }
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For normal application logic, developers work in the lsFusion language and the platform generates and optimizes SQL. Low-level SQL mechanisms remain available for specialized integration and extension cases."
+              }
             },
             {
               "@type": "Question",
               "name": "Can an lsFusion ERP integrate with existing systems?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Yes. The platform supports external and internal integration through HTTP, files, Java and SQL mechanisms." }
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The platform supports external and internal integration through HTTP, files, Java and SQL mechanisms. See the integration documentation."
+              }
             },
             {
               "@type": "Question",
               "name": "Can the application be deployed on your own infrastructure?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Yes. The platform provides automatic, manual and Docker-based installation paths for development and production environments." }
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The platform provides automatic, manual and Docker-based installation paths for development and production environments. See the installation guide."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do company-specific changes survive product updates?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Extensions let one module change the classes, forms and logic declared in another, so company changes live in separate modules instead of a fork. When an update changes what they rely on, check them for compatibility."
+              }
             }
           ]
         }
@@ -114,7 +143,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
     </script>
 </head>
-<body class="flex">
+<body class="flex case-page case-erp">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TRJTB9CH"
                   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -143,241 +172,279 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
 </nav>
 
-<main class="inner landing">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="/">Home</a> / <a href="/solutions">Solutions</a> / ERP application development platform
-    </nav>
-
-    <header class="landing-hero">
-        <span class="eyebrow">Custom ERP · Open source · Code-first low-code</span>
-        <h1>ERP application development platform</h1>
-        <p class="lead">Build an ERP around your operating model instead of forcing unique processes into a fixed product. lsFusion gives developers one language for data, calculations, actions and forms, while the platform handles persistence, query generation and client-server synchronization.</p>
-        <div class="landing-actions">
-            <a class="btn" href="https://demo.lsfusion.org/mycompany" target="_blank" rel="noopener">Open the MyCompany ERP demo</a>
-            <a class="btn-secondary" href="https://github.com/lsfusion-solutions/mycompany" target="_blank" rel="noopener">View ERP source code</a>
-            <a class="btn-secondary" href="https://docs.lsfusion.org/Examples/" target="_blank" rel="noopener">Explore examples</a>
-        </div>
-    </header>
-
-    <aside class="landing-note" aria-labelledby="platform-not-product">
-        <h2 id="platform-not-product">A development platform is not an off-the-shelf ERP</h2>
-        <p>lsFusion provides the technology for creating and evolving an ERP application. It does not replace implementation work, process analysis or country-specific accounting requirements. If a ready product already covers your processes, adopting it may be faster. The platform is most valuable when the system must reflect a company-specific operating model.</p>
-    </aside>
-
-    <section class="landing-section" aria-labelledby="when-custom-erp">
-        <h2 id="when-custom-erp">When a custom ERP platform makes sense</h2>
-        <p class="section-intro">Custom development is justified when the differentiating part of the business cannot be represented as a small set of settings in a standard package.</p>
-        <div class="landing-grid">
-            <article class="landing-card">
-                <h3>Processes are the product</h3>
-                <p>Pricing, fulfillment, purchasing, planning or approval rules encode how the company operates and continue to evolve after launch.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Data logic is interconnected</h3>
-                <p>Inventory, balances, limits and derived indicators depend on large sets of related records and must remain consistent across workflows.</p>
-            </article>
-            <article class="landing-card">
-                <h3>The application must live for years</h3>
-                <p>The team needs source control, modular changes, integrations and a deployment model it can operate without being locked into a per-user platform license.</p>
-            </article>
-        </div>
-    </section>
-
-    <section class="landing-section" aria-labelledby="erp-foundation">
-        <h2 id="erp-foundation">What lsFusion provides for ERP development</h2>
-        <p class="section-intro">The platform derives repetitive infrastructure from a shared application model, while business-specific decisions remain explicit in source code.</p>
-        <div class="landing-grid concept-grid">
-            <article class="landing-card">
-                <h3>Data and calculations</h3>
-                <p>Classes and properties describe stored data, relationships and calculated values. Dependencies are reused by actions, constraints, forms and reports.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Transactions and business rules</h3>
-                <p>Actions change application state; events and constraints enforce rules close to the model instead of duplicating checks across multiple clients.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Forms and workplaces</h3>
-                <p>Forms describe how users work with one or many business objects. The same application can be used through web and desktop clients.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Integration and extension</h3>
-                <p>HTTP interfaces, files, email, Java interoperability and low-level SQL mechanisms cover integration cases that go beyond the standard language.</p>
-            </article>
-        </div>
-    </section>
-
-    <section class="landing-section" aria-labelledby="stack-comparison">
-        <h2 id="stack-comparison">A conventional ERP stack and lsFusion</h2>
-        <p class="section-intro">The difference is not “code versus no code.” It is how much of the repetitive technical work the platform performs itself based on the business model.</p>
-        <div class="comparison-wrap">
-            <table class="comparison-table" aria-labelledby="stack-comparison">
-                <thead>
-                    <tr>
-                        <th scope="col">Area</th>
-                        <th scope="col">Conventional multi-layer stack</th>
-                        <th scope="col">lsFusion application</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Application model</th>
-                        <td>Domain objects, persistence mappings, services, endpoints and UI models are coordinated across frameworks.</td>
-                        <td>Classes, properties, actions and forms are described in the lsFusion language and composed as modules.</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Data processing</th>
-                        <td>The team designs ORM access, queries and batch operations and then tunes critical paths.</td>
-                        <td>Developers describe operations in lsFusion; the platform optimizes data processing and generates SQL for the database server.</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">User interface</th>
-                        <td>Backend APIs and frontend state are implemented and synchronized as separate layers.</td>
-                        <td>Declarative forms combine stored and calculated properties and update automatically when the underlying data changes.</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Integrity</th>
-                        <td>Validation may be repeated in the database, services and clients.</td>
-                        <td>Constraints and events are based on the same properties used by calculations and forms.</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Extensions</th>
-                        <td>The available extension points depend on the selected frameworks and services.</td>
-                        <td>Java, HTTP, files and SQL integration mechanisms are available when standard platform constructs are not enough.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </section>
-
-    <section class="landing-section code-layout" aria-labelledby="erp-code-example">
-        <div>
-            <h2 id="erp-code-example">From an ERP model to a working form</h2>
-            <p>This module declares orders with lines, a calculated line amount and an aggregated order total. The platform compiles the aggregation into optimized SQL and keeps the form synchronized when lines change. A production module extends the same model with posting actions, constraints, permissions, reports and integrations.</p>
-            <p>See more in the <a href="https://docs.lsfusion.org/Examples/" target="_blank" rel="noopener">official examples</a> and the <a href="https://docs.lsfusion.org/Paradigm/" target="_blank" rel="noopener">lsFusion paradigm overview</a>.</p>
-        </div>
-        <pre><code>CLASS Order 'Order';
-date 'Date' = DATA DATE (Order);
-number 'Number' = DATA INTEGER (Order);
-
-CLASS OrderLine 'Order line';
-order 'Order' = DATA Order (OrderLine) NONULL DELETE;
-
-quantity 'Quantity' = DATA NUMERIC[10,2] (OrderLine);
-price 'Price' = DATA NUMERIC[10,2] (OrderLine);
-amount 'Amount' (OrderLine l) = quantity(l) * price(l);
-
-total 'Total' = GROUP SUM amount(OrderLine l) BY order(l);
-
-FORM orders 'Orders'
-    OBJECTS o = Order
-    PROPERTIES(o) READONLY number, date, total
-    OBJECTS l = OrderLine
-    PROPERTIES(l) READONLY quantity, price, amount
-    FILTERS order(l) = o
-;</code></pre>
-    </section>
-
-    <section class="landing-section" aria-labelledby="erp-example">
-        <h2 id="erp-example">Inspect a real ERP application</h2>
-        <p class="section-intro">MyCompany is an open-source business management application built with lsFusion. Use it to evaluate the platform through an actual system rather than an isolated code sample.</p>
-        <div class="landing-grid">
-            <article class="landing-card">
-                <h3>Run the application</h3>
-                <p>Explore orders, inventory, purchasing and other connected workflows in the <a href="https://demo.lsfusion.org/mycompany" target="_blank" rel="noopener">MyCompany demo</a>.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Read the source</h3>
-                <p>Review the project structure and implementation in the public <a href="https://github.com/lsfusion-solutions/mycompany" target="_blank" rel="noopener">MyCompany repository</a>.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Understand the product scope</h3>
-                <p>Visit the <a href="https://mycompany.lsfusion.org/erp-for-developers/" target="_blank" rel="noopener">ERP guide for developers</a> to see how the ready application and the underlying platform relate.</p>
-            </article>
-        </div>
-    </section>
-
-    <section class="landing-section" aria-labelledby="erp-scenarios">
-        <h2 id="erp-scenarios">ERP domains you can model</h2>
-        <p class="section-intro">lsFusion is a general development platform. The exact functional scope is defined by your application and any ready modules you choose to reuse.</p>
-        <div class="landing-grid">
-            <article class="landing-card">
-                <h3>Sales and pricing</h3>
-                <p>Orders, contracts, price rules, discounts, limits, approvals and documents connected to customers and products.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Inventory and procurement</h3>
-                <p>Stock balances, reservations, replenishment, purchasing, receiving and movement between warehouses.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Planning and operations</h3>
-                <p>Production, resource planning, scheduling, task execution and company-specific operational workflows.</p>
-            </article>
-        </div>
-    </section>
-
-    <section class="landing-section" aria-labelledby="pilot-plan">
-        <h2 id="pilot-plan">A practical path to an ERP pilot</h2>
-        <ol class="migration-steps">
-            <li><strong>Select one process.</strong> Choose a bounded workflow with measurable business value.</li>
-            <li><strong>Model the domain.</strong> Define objects, stored data, calculations and integrity rules.</li>
-            <li><strong>Build user workflows.</strong> Add actions, forms, permissions and required reports.</li>
-            <li><strong>Connect real systems.</strong> Test imports, APIs and coexistence with the current landscape.</li>
-            <li><strong>Measure the result.</strong> Evaluate delivery effort, data processing, usability and operations.</li>
-        </ol>
-    </section>
-
-    <section class="landing-section" aria-labelledby="fit-check">
-        <h2 id="fit-check">Is lsFusion the right ERP development platform?</h2>
-        <div class="fit-grid">
-            <div class="fit-column">
-                <h3>A strong fit when…</h3>
-                <ul>
-                    <li>the ERP must follow unique or frequently changing processes;</li>
-                    <li>business rules connect many transactional objects and calculations;</li>
-                    <li>the team wants open source code and controlled infrastructure;</li>
-                    <li>web and desktop workplaces can use a shared application model.</li>
+<main id="top">
+    <section class="case-hero">
+        <div class="inner case-hero-grid">
+            <div class="case-hero-copy">
+                <p class="case-eyebrow"><span></span> Custom ERP · Open source · Code-first</p>
+                <h1>ERP development platform built around <em>your processes</em></h1>
+                <p class="case-hero-lead">Build an ERP around your operating model instead of forcing unique processes into a fixed product. Developers describe data, calculations, actions and forms in one language, while the platform handles persistence, query generation and client–server synchronization.</p>
+                <div class="case-actions">
+                    <a href="https://demo.lsfusion.org/mycompany/" class="case-primary-action" target="_blank">MyCompany demo <span>↗</span></a>
+                    <a href="https://github.com/lsfusion-solutions/mycompany" class="case-secondary-action" target="_blank">ERP source code</a>
+                </div>
+                <ul class="case-proof">
+                    <li><strong>up to 10,000</strong><span>concurrent users in production</span></li>
+                    <li><strong>1 billion</strong><span>records in production</span></li>
+                    <li><strong>LGPL v3</strong><span>no per-user licenses</span></li>
                 </ul>
             </div>
-            <div class="fit-column">
-                <h3>Probably not the first choice when…</h3>
-                <ul>
-                    <li>a standard ERP already matches the process with minimal configuration;</li>
-                    <li>the project expects an automatic conversion from another ERP platform;</li>
-                    <li>only non-technical users should build the entire system visually;</li>
-                    <li>a native offline mobile application is the primary client.</li>
-                </ul>
+            <div class="case-preview">
+                <div class="case-browser">
+                    <div class="case-browser-bar"><i></i><i></i><i></i><span>MyCompany ERP · built on lsFusion</span></div>
+                    <img src="/imgs/cases/manufacturing-demo-en.webp" width="1200" height="700" alt="Production orders in MyCompany, an open-source ERP built on lsFusion" />
+                </div>
+                <div class="case-float-card top"><span class="case-float-icon">ACID</span><div><strong>ACID out of the box</strong><small>no manual locks or transactions</small></div></div>
+                <div class="case-float-card bottom"><span class="case-float-icon">ERP</span><div><strong>MyCompany</strong><small>open-source ERP on lsFusion</small></div></div>
             </div>
         </div>
     </section>
 
-    <section class="landing-section" aria-labelledby="erp-faq">
-        <h2 id="erp-faq">ERP development platform FAQ</h2>
-        <div class="faq-list">
-            <article class="faq-item">
-                <h3>Is lsFusion a ready-to-use ERP?</h3>
-                <p>No. lsFusion is a platform for building business applications. Ready solutions such as <a href="https://mycompany.lsfusion.org/" target="_blank" rel="noopener">MyCompany</a> are separate applications built on it.</p>
-            </article>
-            <article class="faq-item">
-                <h3>Do ERP developers have to write SQL?</h3>
-                <p>For normal application logic, developers work in the lsFusion language and the platform generates and optimizes SQL. Low-level SQL mechanisms remain available for specialized integration and extension cases.</p>
-            </article>
-            <article class="faq-item">
-                <h3>Can an lsFusion ERP integrate with existing systems?</h3>
-                <p>Yes. The platform supports external and internal integration through HTTP, files, Java and SQL mechanisms. See the <a href="https://docs.lsfusion.org/Integration/" target="_blank" rel="noopener">integration documentation</a>.</p>
-            </article>
-            <article class="faq-item">
-                <h3>Can the application be deployed on your own infrastructure?</h3>
-                <p>Yes. The platform provides automatic, manual and Docker-based installation paths for development and production environments. See the <a href="https://docs.lsfusion.org/Install/" target="_blank" rel="noopener">installation guide</a>.</p>
-            </article>
+    <section class="case-trust-strip">
+        <div class="inner case-trust-row">
+            <span>Business systems built on lsFusion</span>
+            <ul>
+                <li><b>◇</b> MyCompany</li>
+                <li><b>◇</b> lsFusion ERP</li>
+                <li><b>◇</b> LSF WMS</li>
+                <li><b>◇</b> MITE</li>
+                <li><b>◇</b> barSettings</li>
+            </ul>
         </div>
     </section>
 
-    <section class="landing-cta" aria-labelledby="start-erp-pilot">
-        <h2 id="start-erp-pilot">Evaluate the platform through a working ERP</h2>
-        <p>Open MyCompany, inspect its source code and use one real business process to define a focused technical pilot.</p>
-        <div class="landing-actions">
-            <a class="btn" href="https://demo.lsfusion.org/mycompany" target="_blank" rel="noopener">Open MyCompany demo</a>
-            <a class="btn-secondary" href="https://github.com/lsfusion-solutions/mycompany" target="_blank" rel="noopener">View source code</a>
+    <section class="case-value-section">
+        <div class="inner">
+            <div class="case-section-heading center">
+                <p class="case-kicker">When a custom ERP makes sense</p>
+                <h2>A platform for the processes that make a company different</h2>
+                <p>lsFusion is the technology for creating and evolving an ERP application. It does not replace process analysis, implementation work or country-specific accounting, and if a ready product already covers your processes, adopting it may be faster. The platform is most valuable when the system must reflect a company’s own operating model.</p>
+            </div>
+            <div class="case-value-grid">
+                <article class="case-value-card">
+                    <span class="case-value-icon">PROC</span>
+                    <h3>Processes make the difference</h3>
+                    <p>Pricing, fulfillment, purchasing, planning or approval rules encode how the company operates and keep evolving after launch.</p>
+                </article>
+                <article class="case-value-card">
+                    <span class="case-value-icon">DATA</span>
+                    <h3>Data logic is interconnected</h3>
+                    <p>Inventory, balances, limits and derived indicators depend on large sets of related records and must stay consistent across workflows.</p>
+                </article>
+                <article class="case-value-card">
+                    <span class="case-value-icon">YEARS</span>
+                    <h3>The application lives for years</h3>
+                    <p>The team needs source control, modular changes, integrations and a deployment model it can run without a per-user platform license.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-platform-section">
+        <div class="inner case-platform-grid">
+            <div class="case-platform-copy">
+                <p class="case-kicker">One model for the whole ERP</p>
+                <h2>From an ERP model to a working form</h2>
+                <p>The example declares orders with lines, a calculated line amount, an aggregated order total and a form. The platform compiles the aggregation into optimized SQL and updates the total in an open form as soon as its lines change. A production module extends the same model with posting actions, constraints, permissions, reports and integrations.</p>
+                <ul class="case-check-list">
+                    <li><span>✓</span><div><b>Data and calculations</b> — classes and properties for stored data, relationships and calculated values</div></li>
+                    <li><span>✓</span><div><b>Transactions and rules</b> — events and constraints next to the model instead of checks repeated in every client</div></li>
+                    <li><span>✓</span><div><b>Forms and workplaces</b> — one application for web and desktop clients</div></li>
+                    <li><span>✓</span><div><b>Integration and extension</b> — HTTP, files, email, Java and SQL when the standard language is not enough</div></li>
+                </ul>
+                <a href="https://docs.lsfusion.org/Examples/" class="case-text-link-light" target="_blank">See the official examples →</a>
+            </div>
+            <div class="case-stack">
+                <div class="case-stack-label"><span>ERP application stack</span><span>Your modules on an open-source stack</span></div>
+                <div class="case-stack-layer"><span>YOU</span><div><strong>Your ERP modules</strong><small>company processes, rules, forms and integrations</small></div><em>Git</em></div>
+                <div class="case-stack-layer"><span>MOD</span><div><strong>Reused modules</strong><small>for example, from the open-source MyCompany</small></div><em>optional</em></div>
+                <div class="case-stack-layer"><span>LSF</span><div><strong>lsFusion server</strong><small>transactions, events and SQL generation on the JVM</small></div><em>LGPL v3</em></div>
+                <div class="case-stack-layer"><span>DB</span><div><strong>PostgreSQL</strong><small>data, queries and ACID transactions</small></div><em>SQL</em></div>
+                <pre class="case-code-note"><b>CLASS</b> Order; <b>CLASS</b> OrderLine;
+order = <b>DATA</b> Order (OrderLine) <b>NONULL DELETE</b>;
+quantity = <b>DATA</b> NUMERIC[10,2] (OrderLine);
+price = <b>DATA</b> NUMERIC[10,2] (OrderLine);
+amount (OrderLine l) = quantity(l) * price(l);
+total = <b>GROUP SUM</b> amount(OrderLine l) <b>BY</b> order(l);
+
+<b>FORM</b> orders 'Orders'
+    <b>OBJECTS</b> o = Order <b>PROPERTIES</b>(o) total
+    <b>OBJECTS</b> l = OrderLine <b>PROPERTIES</b>(l) quantity, price, amount
+    <b>FILTERS</b> order(l) = o;</pre>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-modules-section">
+        <div class="inner">
+            <div class="case-section-heading">
+                <p class="case-kicker">ERP domains you can model</p>
+                <h2>Model the domains your business runs on</h2>
+                <p>lsFusion is a general development platform: the scope is defined by your application and by the ready modules you choose to reuse. These are typical domains; MyCompany, lsFusion ERP and LSF WMS show many of them in working code.</p>
+            </div>
+            <div class="case-module-grid">
+                <article class="case-module-card">
+                    <span>SALE</span>
+                    <h3>Sales and pricing</h3>
+                    <p>Orders, contracts, price rules, discounts, limits and approvals.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>STOCK</span>
+                    <h3>Inventory and procurement</h3>
+                    <p>Balances, reservations, replenishment, purchasing and receiving.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>WMS</span>
+                    <h3>Warehouse management</h3>
+                    <p>Bin locations, warehouse processes and resources across one or more warehouses.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>MFG</span>
+                    <h3>Production and planning</h3>
+                    <p>Production orders, bills of materials, resource planning and scheduling.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>INV</span>
+                    <h3>Invoicing and payments</h3>
+                    <p>Customer invoices, payment tracking and a payment calendar.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>POS</span>
+                    <h3>Retail</h3>
+                    <p>Retail and wholesale operations, point-of-sale workstations and discounts.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>PRJ</span>
+                    <h3>Projects and HR</h3>
+                    <p>Task boards, time tracking, employee records and payslips.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>API</span>
+                    <h3>Integration</h3>
+                    <p>Exchange with other systems over HTTP in JSON, XML, CSV, XLS and DBF.</p>
+                </article>
+            </div>
+            <div class="case-module-note"><span>i</span><div><b>Start from working code.</b> MyCompany is an open-source ERP built on lsFusion: run the <a href="https://demo.lsfusion.org/mycompany/" target="_blank">demo</a>, read the <a href="https://github.com/lsfusion-solutions/mycompany" target="_blank">source</a> and see the <a href="/solutions">other solutions</a>.</div></div>
+        </div>
+    </section>
+
+    <section class="case-flow-section">
+        <div class="inner case-flow-grid">
+            <div class="case-flow-copy">
+                <p class="case-kicker">A practical path to an ERP pilot</p>
+                <h2>Start with one process</h2>
+                <p>Choose a bounded workflow with measurable business value, prove it on real data and grow the model module by module.</p>
+                <ul class="case-simple-list">
+                    <li><b>Select one process</b> with measurable business value.</li>
+                    <li><b>Model the domain:</b> objects, stored data, calculations and integrity rules.</li>
+                    <li><b>Build user workflows:</b> actions, forms, permissions and the required reports.</li>
+                    <li><b>Connect real systems:</b> test imports, APIs and coexistence with the current landscape.</li>
+                    <li><b>Assess the result:</b> development effort, data processing speed, usability and maintenance.</li>
+                </ul>
+            </div>
+            <div class="case-flow-board">
+                <div class="case-flow-node n1"><span>1</span><div><strong>Process</strong><small>one bounded workflow</small></div></div>
+                <div class="case-flow-node n2"><span>2</span><div><strong>Model</strong><small>objects, data, rules</small></div></div>
+                <div class="case-flow-node n3"><span>3</span><div><strong>Workplaces</strong><small>forms, permissions, reports</small></div></div>
+                <div class="case-flow-node n4"><span>4</span><div><strong>Integrations</strong><small>imports and APIs</small></div></div>
+                <div class="case-flow-core"><span><strong>Pilot</strong><small>measure, then grow</small></span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-compare-section">
+        <div class="inner case-compare-grid">
+            <div class="case-compare-copy">
+                <p class="case-kicker">Less repetitive technical work</p>
+                <h2>A conventional ERP stack and lsFusion</h2>
+                <p>The difference is not “code versus no code”. It is how much of the repetitive technical work the platform performs itself based on the business model.</p>
+                <a href="https://docs.lsfusion.org/Integration/" class="case-inline-link" target="_blank">Read about integration →</a>
+            </div>
+            <div class="case-compare-panel" role="table" aria-label="A conventional ERP stack and lsFusion">
+                <div class="case-compare-head" role="row"><span role="columnheader">Area</span><span role="columnheader">Conventional multi-layer stack</span><span role="columnheader">lsFusion application</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Application model</strong><span role="cell" data-label="Conventional multi-layer stack">Domain objects, persistence mappings, services, endpoints and UI models are coordinated across frameworks</span><span role="cell" data-label="lsFusion application">Classes, properties, actions and forms in one language, composed as modules</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Data processing</strong><span role="cell" data-label="Conventional multi-layer stack">The team designs ORM access, queries and batch operations, then tunes the critical paths</span><span role="cell" data-label="lsFusion application">The platform optimizes data processing and generates SQL for the database server</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">User interface</strong><span role="cell" data-label="Conventional multi-layer stack">Backend APIs and frontend state are built and synchronized as separate layers</span><span role="cell" data-label="lsFusion application">Declarative forms update automatically as the user changes data</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Integrity</strong><span role="cell" data-label="Conventional multi-layer stack">Validation may be repeated in the database, the services and the clients</span><span role="cell" data-label="lsFusion application">Constraints and events use the same properties as calculations and forms</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Extensions</strong><span role="cell" data-label="Conventional multi-layer stack">Extension points depend on the chosen frameworks and services</span><span role="cell" data-label="lsFusion application">Java, HTTP, files and SQL when standard constructs are not enough</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-fit-section">
+        <div class="inner">
+            <div class="case-section-heading center">
+                <p class="case-kicker">An honest fit check</p>
+                <h2>Is lsFusion the right ERP development platform?</h2>
+            </div>
+            <div class="case-fit-grid">
+                <div class="case-fit-card yes">
+                    <h3>A strong fit when…</h3>
+                    <ul>
+                        <li>the ERP must follow unique or frequently changing processes;</li>
+                        <li>business rules connect many transactional objects and calculations;</li>
+                        <li>the team wants open source code and controlled infrastructure;</li>
+                        <li>web and desktop workplaces can share one application model.</li>
+                    </ul>
+                </div>
+                <div class="case-fit-card no">
+                    <h3>Probably not the first choice when…</h3>
+                    <ul>
+                        <li>a standard ERP already matches the process with minimal configuration;</li>
+                        <li>the project expects an automatic conversion from another ERP platform;</li>
+                        <li>only non-technical users should build the entire system visually;</li>
+                        <li>a native offline mobile application is the primary client.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-steps-section">
+        <div class="inner case-steps-grid">
+            <div class="case-steps-copy">
+                <p class="case-kicker">Inspect a real ERP application</p>
+                <h2>Evaluate the platform on working code</h2>
+                <p>MyCompany is an open-source business management application built with lsFusion. Use it to judge the platform on a real system rather than on an isolated code sample.</p>
+            </div>
+            <ol class="case-steps">
+                <li><span>01</span><div><strong><a href="https://demo.lsfusion.org/mycompany/" target="_blank">Run the MyCompany demo</a></strong><small>Orders, inventory, purchasing and other connected workflows</small></div><em>Demo</em></li>
+                <li><span>02</span><div><strong><a href="https://github.com/lsfusion-solutions/mycompany" target="_blank">Read the source code</a></strong><small>The project structure and implementation in the public repository</small></div><em>Open source</em></li>
+                <li><span>03</span><div><strong><a href="https://mycompany.lsfusion.org/erp-for-developers/" target="_blank">See how product and platform relate</a></strong><small>The ERP guide for developers on the MyCompany site</small></div><em>Guide</em></li>
+                <li><span>04</span><div><strong><a href="https://docs.lsfusion.org/Paradigm/" target="_blank">Learn the paradigm</a></strong><small>Classes, properties, actions, events, constraints and forms</small></div><em>Docs</em></li>
+                <li><span>05</span><div><strong><a href="https://docs.lsfusion.org/Install/" target="_blank">Install the platform</a></strong><small>Automatic, manual and Docker-based installation</small></div><em>Free</em></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="case-faq-section">
+        <div class="inner case-faq-grid">
+            <div class="case-section-heading">
+                <p class="case-kicker">ERP development questions</p>
+                <h2>ERP development platform FAQ</h2>
+                <p><a href="https://docs.lsfusion.org/" target="_blank">Read the documentation</a></p>
+            </div>
+            <div class="case-faq-list">
+                <details open><summary>Is lsFusion a ready-to-use ERP?<span></span></summary><p>No. lsFusion is a platform for building business applications. Ready solutions such as MyCompany are separate applications built on it.</p></details>
+                <details><summary>Do ERP developers have to write SQL?<span></span></summary><p>For normal application logic, developers work in the lsFusion language and the platform generates and optimizes SQL. Low-level SQL mechanisms remain available for specialized integration and extension cases.</p></details>
+                <details><summary>Can an lsFusion ERP integrate with existing systems?<span></span></summary><p>Yes. The platform supports external and internal integration through HTTP, files, Java and SQL mechanisms. See the <a href="https://docs.lsfusion.org/Integration/" target="_blank">integration documentation</a>.</p></details>
+                <details><summary>Can the application be deployed on your own infrastructure?<span></span></summary><p>Yes. The platform provides automatic, manual and Docker-based installation paths for development and production environments. See the <a href="https://docs.lsfusion.org/Install/" target="_blank">installation guide</a>.</p></details>
+                <details><summary>How do company-specific changes survive product updates?<span></span></summary><p>Extensions let one module change the classes, forms and logic declared in another, so company changes live in separate modules instead of a fork. When an update changes what they rely on, check them for compatibility.</p></details>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-final-cta">
+        <div class="inner case-final-row">
+            <div class="case-final-copy">
+                <p class="case-kicker">Start from a real ERP</p>
+                <h2>Evaluate the platform through a working ERP</h2>
+                <p>Open MyCompany, inspect its source code and use one real business process to define a focused technical pilot.</p>
+            </div>
+            <div class="case-actions">
+                <a href="https://demo.lsfusion.org/mycompany/" class="case-primary-action" target="_blank">Open MyCompany demo <span>↗</span></a>
+                <a href="https://github.com/lsfusion-solutions/mycompany" class="case-secondary-action" target="_blank">View source code</a>
+            </div>
         </div>
     </section>
 </main>
@@ -400,6 +467,13 @@ FORM orders 'Orders'
                 <li><h3>Install</h3></li>
                 <li><a href="https://docs.lsfusion.org/Execution_auto/" target="_blank">Automatically</a></li>
                 <li><a href="https://docs.lsfusion.org/Execution_manual/" target="_blank">Manually</a></li>
+            </ul>
+            <ul>
+                <li><h3>Platform</h3></li>
+                <li><a href="/erp-application-development-platform" class="active">ERP platform</a></li>
+                <li><a href="/code-first-low-code-platform">Low-code platform</a></li>
+                <li><a href="/ai-ready-platform">AI-ready platform</a></li>
+                <li><a href="/web-application-development-platform">Web app platform</a></li>
             </ul>
             <ul>
                 <li><h3>Solutions</h3></li>

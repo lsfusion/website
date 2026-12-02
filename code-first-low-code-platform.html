@@ -33,7 +33,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Code-First Low-Code Platform for Business Apps | lsFusion" />
-    <meta name="twitter:description" content="Declarative development, generated UI and SQL-native processing for complex business applications." />
+    <meta name="twitter:description" content="A code-first low-code platform for complex business logic, data-intensive systems and full control over your application." />
     <meta name="twitter:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
     <meta name="twitter:image:alt" content="lsFusion — open-source platform for business applications" />
 
@@ -42,7 +42,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
 
     <link href="/css/app.css" rel="stylesheet" type="text/css" />
-    <link href="/css/landing.css" rel="stylesheet" type="text/css" />
+    <link href="/css/case.css" rel="stylesheet" type="text/css" />
 
     <link rel="apple-touch-icon" sizes="180x180" href="/imgs/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon/favicon_32x32.png">
@@ -55,52 +55,87 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@graph": [
         {
           "@type": "BreadcrumbList",
+          "@id": "https://lsfusion.org/code-first-low-code-platform#breadcrumb",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "lsFusion", "item": "https://lsfusion.org/" },
-            { "@type": "ListItem", "position": 2, "name": "Code-first low-code platform", "item": "https://lsfusion.org/code-first-low-code-platform" }
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "lsFusion",
+              "item": "https://lsfusion.org/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Code-first low-code platform",
+              "item": "https://lsfusion.org/code-first-low-code-platform"
+            }
           ]
         },
         {
-          "@type": "WebPage",
+          "@type": [
+            "WebPage",
+            "FAQPage"
+          ],
           "@id": "https://lsfusion.org/code-first-low-code-platform#webpage",
           "url": "https://lsfusion.org/code-first-low-code-platform",
           "name": "Code-First Low-Code Platform for Business Apps | lsFusion",
-          "description": "Build complex business applications with an open-source, code-first low-code platform.",
+          "description": "Build business apps with lsFusion: an open-source, code-first low-code platform with declarative logic, generated UI and SQL-native data processing.",
           "inLanguage": "en",
+          "breadcrumb": {
+            "@id": "https://lsfusion.org/code-first-low-code-platform#breadcrumb"
+          },
           "about": {
             "@type": "SoftwareApplication",
             "name": "lsFusion",
             "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Windows, Linux, macOS",
             "license": "https://opensource.org/license/lgpl-3-0",
             "url": "https://lsfusion.org/",
             "sameAs": [
-              "https://github.com/lsFusion",
+              "https://github.com/lsfusion",
               "https://docs.lsfusion.org/"
             ]
-          }
-        },
-        {
-          "@type": "FAQPage",
+          },
           "mainEntity": [
             {
               "@type": "Question",
               "name": "Is lsFusion a no-code platform?",
-              "acceptedAnswer": { "@type": "Answer", "text": "No. lsFusion is a code-first low-code platform. Developers describe the domain model, business rules and forms in a declarative language, while the platform automates repetitive application infrastructure." }
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. lsFusion is code-first low-code. Developers write a declarative model; the platform automates the repetitive application infrastructure around it."
+              }
             },
             {
               "@type": "Question",
-              "name": "Is lsFusion open source?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Yes. The platform and IDE source code are public, and the platform is distributed under the LGPL v3 license." }
+              "name": "Is lsFusion really open source?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The source code of the platform and the IntelliJ IDEA plugin is public, and the platform is distributed under the LGPL v3 license."
+              }
             },
             {
               "@type": "Question",
               "name": "What applications is lsFusion designed for?",
-              "acceptedAnswer": { "@type": "Answer", "text": "lsFusion is designed for data-intensive business applications with complex rules, transactions, forms, permissions and integrations, including ERP, WMS and custom internal systems." }
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Data-intensive business applications with complex rules, transactions, forms, permissions and integrations, such as ERP, WMS and custom internal systems. See the ERP development platform page."
+              }
             },
             {
               "@type": "Question",
-              "name": "Can developers extend an lsFusion application with Java or SQL?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Yes. The platform supports integration with Java, SQL and external systems when application-specific extensions are required." }
+              "name": "Can developers use Java or SQL?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Java interoperability, SQL access and integration mechanisms are available when a project needs application-specific extensions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can users change anything without a developer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Users set up the tables of any form themselves: they add filters and sorting, show, hide and reorder columns, group data and calculate sums. The application logic itself is written by developers."
+              }
             }
           ]
         }
@@ -108,7 +143,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
     </script>
 </head>
-<body class="flex">
+<body class="flex case-page case-lowcode">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TRJTB9CH"
                   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -137,140 +172,273 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
 </nav>
 
-<main class="inner landing">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="/">Home</a> / Code-first low-code platform
-    </nav>
-
-    <header class="landing-hero">
-        <span class="eyebrow">Open source · LGPL v3 · Code-first</span>
-        <h1>Code-first low-code platform for complex business applications</h1>
-        <p class="lead">lsFusion reduces application boilerplate without hiding the code. Describe data, business rules and interfaces in one declarative language; let the platform handle persistence, queries, reactive updates and UI generation.</p>
-        <div class="landing-actions">
-            <a class="btn" href="/try">Try lsFusion online</a>
-            <a class="btn-secondary" href="https://docs.lsfusion.org/" target="_blank">Read the documentation</a>
-            <a class="btn-secondary" href="https://github.com/lsFusion" target="_blank">View source on GitHub</a>
-        </div>
-    </header>
-
-    <section class="landing-section" aria-labelledby="low-code-difference">
-        <h2 id="low-code-difference">Low-code for developers, not a closed visual builder</h2>
-        <p class="section-intro">The “low-code” part is the amount of infrastructure the platform derives from a compact model. The application itself remains explicit, versionable source code that a development team can review, test and extend.</p>
-        <div class="landing-grid">
-            <article class="landing-card">
-                <h3>One declarative model</h3>
-                <p>Classes, stored and calculated data, actions, constraints and forms are described in the same language. Changes in the model propagate through the application instead of being repeated across layers.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Data processing without an ORM boundary</h3>
-                <p>Set-oriented logic can be translated into optimized database queries. Developers work with business meaning while lsFusion decides how to execute operations on the application or database server.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Generated, reactive interfaces</h3>
-                <p>Forms can combine editable and calculated data. The platform keeps values and interface state synchronized when data changes, reducing manual client-server plumbing.</p>
-            </article>
-        </div>
-    </section>
-
-    <section class="landing-section code-layout" aria-labelledby="declarative-example">
-        <div>
-            <h2 id="declarative-example">A business model that becomes an application</h2>
-            <p>This small lsFusion module declares a business object, two properties and a form. The same model can then grow with calculations, constraints, events, reports, security rules and integrations.</p>
-            <p><a href="https://docs.lsfusion.org/Examples/" target="_blank">Explore more lsFusion examples</a> or compare the platform’s <a href="/features">full feature set</a>.</p>
-        </div>
-        <pre><code>CLASS Order 'Order';
-
-isPosted 'Completed' = DATA BOOLEAN (Order);
-number 'Number' = DATA INTEGER (Order);
-
-FORM orders
-    OBJECTS o = Order
-    PROPERTIES(o) READONLY isPosted, number
-;</code></pre>
-    </section>
-
-    <section class="landing-section" aria-labelledby="open-source-control">
-        <h2 id="open-source-control">What open source means for your project</h2>
-        <p class="section-intro">Open source is useful when it changes what your team can inspect, deploy and maintain—not merely when a repository is public.</p>
-        <ul class="control-list">
-            <li><strong>Platform and IDE source are available.</strong> Your developers can inspect platform behavior, propose changes and build a customized version when required.</li>
-            <li><strong>The platform is licensed under LGPL v3.</strong> It can be used, distributed and modified under the terms of a recognized free-software license.</li>
-            <li><strong>You choose the application environment.</strong> lsFusion applications can run on infrastructure you control, with direct access to operational diagnostics and the database.</li>
-            <li><strong>Extensions are not a dead end.</strong> Java interoperability, SQL access and integration mechanisms cover cases that should not be forced into a visual component model.</li>
-        </ul>
-    </section>
-
-    <section class="landing-section" aria-labelledby="use-cases">
-        <h2 id="use-cases">Where lsFusion fits best</h2>
-        <p class="section-intro">The platform is aimed at transactional, data-intensive systems where business rules evolve and the cost of maintaining duplicated logic grows quickly.</p>
-        <div class="landing-grid">
-            <article class="landing-card">
-                <h3>ERP and operations</h3>
-                <p>Orders, pricing, inventory, purchasing, finance, approvals and other connected processes with many calculations and constraints. See the dedicated <a href="/erp-application-development-platform">ERP development platform overview</a>.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Custom internal systems</h3>
-                <p>Role-based workplaces, registries, workflows and back-office applications that must reflect a company’s own operating model.</p>
-            </article>
-            <article class="landing-card">
-                <h3>Integration-heavy applications</h3>
-                <p>Systems that combine a relational database with APIs, files, email, external services and existing Java or SQL components.</p>
-            </article>
-        </div>
-    </section>
-
-    <section class="landing-section" aria-labelledby="fit-check">
-        <h2 id="fit-check">Is a code-first low-code platform right for you?</h2>
-        <div class="fit-grid">
-            <div class="fit-column">
-                <h3>A strong fit when…</h3>
-                <ul>
-                    <li>business logic is more complex than a collection of CRUD screens;</li>
-                    <li>developers need source control, modularity and repeatable environments;</li>
-                    <li>the system processes large sets of related data and transactions;</li>
-                    <li>you want the productivity of low-code without giving up extensibility.</li>
+<main id="top">
+    <section class="case-hero">
+        <div class="inner case-hero-grid">
+            <div class="case-hero-copy">
+                <p class="case-eyebrow"><span></span> Open source · LGPL v3 · Code-first</p>
+                <h1>Code-first low&#8209;code platform for <em>complex</em> business applications</h1>
+                <p class="case-hero-lead">lsFusion reduces application boilerplate without hiding the code. Describe data, business rules and interfaces in one declarative language, and let the platform handle persistence, queries, reactive updates and UI generation.</p>
+                <div class="case-actions">
+                    <a href="/try" class="case-primary-action">Try lsFusion online</a>
+                    <a href="https://docs.lsfusion.org/" class="case-secondary-action" target="_blank">Read the documentation</a>
+                </div>
+                <ul class="case-proof">
+                    <li><strong>up to x10</strong><span>faster to build and customize complex solutions</span></li>
+                    <li><strong>25K lines</strong><span>a ready-to-use middle-tier ERP system</span></li>
+                    <li><strong>1 language</strong><span>data, rules and interface</span></li>
                 </ul>
             </div>
-            <div class="fit-column">
-                <h3>Probably not the first choice when…</h3>
-                <ul>
-                    <li>the goal is a marketing or content website;</li>
-                    <li>only non-technical users should build the application visually;</li>
-                    <li>the project is a disposable form or a very small standalone dashboard;</li>
-                    <li>a specialized off-the-shelf product already matches the process exactly.</li>
-                </ul>
+            <div class="case-preview">
+                <div class="case-browser dark">
+                    <div class="case-browser-bar"><i></i><i></i><i></i><span>Orders.lsf — IntelliJ IDEA</span></div>
+                    <pre class="case-editor" tabindex="0" aria-label="An example lsFusion module"><span class="k">MODULE</span> Orders;
+
+<span class="k">CLASS</span> Order <span class="s">'Order'</span>;
+number <span class="s">'Number'</span> = <span class="k">DATA</span> INTEGER (Order);
+date <span class="s">'Date'</span> = <span class="k">DATA</span> DATE (Order);
+isPosted <span class="s">'Posted'</span> = <span class="k">DATA</span> BOOLEAN (Order);
+
+<span class="c">// the platform builds the interface</span>
+<span class="k">FORM</span> orders <span class="s">'Orders'</span>
+    <span class="k">OBJECTS</span> o = Order
+    <span class="k">PROPERTIES</span>(o) number, date, isPosted, <span class="k">NEW</span>, <span class="k">DELETE</span>
+;
+
+<span class="k">NAVIGATOR</span> {
+    <span class="k">NEW</span> orders;
+}</pre>
+                </div>
+                <div class="case-float-card top"><span class="case-float-icon">IDE</span><div><strong>IntelliJ IDEA plugin</strong><small>completion · usages · debugger</small></div></div>
+                <div class="case-float-card bottom"><span class="case-float-icon">UI</span><div><strong>Interface from the model</strong><small>web and desktop forms</small></div></div>
             </div>
         </div>
     </section>
 
-    <section class="landing-section" aria-labelledby="faq">
-        <h2 id="faq">Code-first low-code FAQ</h2>
-        <div class="faq-list">
-            <article class="faq-item">
-                <h3>Is lsFusion a no-code platform?</h3>
-                <p>No. lsFusion is code-first low-code. Developers write a declarative model; the platform automates repetitive application infrastructure around it.</p>
-            </article>
-            <article class="faq-item">
-                <h3>Is lsFusion really open source?</h3>
-                <p>Yes. The <a href="https://github.com/lsFusion" target="_blank">platform and IDE source code</a> are public, and the platform is distributed under the <a href="https://opensource.org/license/lgpl-3-0" target="_blank">LGPL v3 license</a>.</p>
-            </article>
-            <article class="faq-item">
-                <h3>What applications is lsFusion designed for?</h3>
-                <p>It is designed for data-intensive business applications with complex rules, transactions, forms, permissions and integrations—such as ERP, WMS and custom internal systems.</p>
-            </article>
-            <article class="faq-item">
-                <h3>Can developers use Java or SQL?</h3>
-                <p>Yes. Java interoperability, SQL access and integration mechanisms are available when a project needs application-specific extensions.</p>
-            </article>
+    <section class="case-trust-strip">
+        <div class="inner case-trust-row">
+            <span>Low-code speed with developer tools</span>
+            <ul>
+                <li><b>◇</b> IntelliJ IDEA</li>
+                <li><b>◇</b> Git</li>
+                <li><b>◇</b> Maven</li>
+                <li><b>◇</b> Java</li>
+                <li><b>◇</b> PostgreSQL</li>
+            </ul>
         </div>
     </section>
 
-    <section class="landing-cta" aria-labelledby="start-building">
-        <h2 id="start-building">See the declarative approach in practice</h2>
-        <p>Open the online environment, follow the examples, or review how lsFusion compares with conventional application development platforms.</p>
-        <div class="landing-actions">
-            <a class="btn" href="/try">Try online</a>
-            <a class="btn-secondary" href="/compare">Compare approaches</a>
+    <section class="case-value-section">
+        <div class="inner">
+            <div class="case-section-heading center">
+                <p class="case-kicker">Low-code for developers</p>
+                <h2>Not a closed visual builder</h2>
+                <p>The “low-code” part is the amount of infrastructure the platform derives from a compact model. The application itself remains explicit, versionable source code that a development team can review, test and extend.</p>
+            </div>
+            <div class="case-value-grid">
+                <article class="case-value-card">
+                    <span class="case-value-icon">LSF</span>
+                    <h3>One declarative model</h3>
+                    <p>Classes, stored and calculated data, actions, constraints and forms are described in the same language. Changes in the model propagate through the application instead of being repeated across layers.</p>
+                </article>
+                <article class="case-value-card">
+                    <span class="case-value-icon">SQL</span>
+                    <h3>Set-based logic compiled to SQL</h3>
+                    <p>Set-oriented logic is translated into optimized database queries. Developers work with business meaning, while lsFusion decides how and where each operation runs.</p>
+                </article>
+                <article class="case-value-card">
+                    <span class="case-value-icon">UI</span>
+                    <h3>Generated, reactive interfaces</h3>
+                    <p>Forms combine editable and calculated data. The platform keeps values and the interface state in sync as data is edited, reducing manual client–server plumbing.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-platform-section">
+        <div class="inner case-platform-grid">
+            <div class="case-platform-copy">
+                <p class="case-kicker">What the platform derives</p>
+                <h2>You write the model, the platform does the rest</h2>
+                <p>A few declarations stand for what usually takes a database schema, an ORM, services and a frontend. The model stays small enough to read, and the platform keeps every part of the application consistent with it.</p>
+                <ul class="case-check-list">
+                    <li><span>✓</span><div><b>Storage</b> — tables and SQL queries from classes and properties</div></li>
+                    <li><span>✓</span><div><b>Incremental updates</b> — calculated and materialized data stays current</div></li>
+                    <li><span>✓</span><div><b>Integrity</b> — global constraints and events inside ACID transactions</div></li>
+                    <li><span>✓</span><div><b>Interface</b> — reactive web and desktop forms from form declarations</div></li>
+                    <li><span>✓</span><div><b>Data exchange</b> — export and import in JSON, XML, CSV, XLS and DBF through form declarations</div></li>
+                </ul>
+                <a href="/features" class="case-text-link-light">Explore the full feature set →</a>
+            </div>
+            <div class="case-stack">
+                <div class="case-stack-label"><span>You declare</span><span>The platform derives</span></div>
+                <div class="case-stack-layer"><span>DATA</span><div><strong>CLASS, DATA, GROUP SUM</strong><small>tables and optimized SQL</small></div><em>storage</em></div>
+                <div class="case-stack-layer"><span>RULE</span><div><strong>CONSTRAINT, WHEN … DO</strong><small>constraint checks and event handlers</small></div><em>integrity</em></div>
+                <div class="case-stack-layer"><span>FORM</span><div><strong>FORM, DESIGN</strong><small>web and desktop interface</small></div><em>UI</em></div>
+                <div class="case-stack-layer"><span>I/O</span><div><strong>IMPORT, EXPORT</strong><small>JSON, XML, CSV, XLS, DBF</small></div><em>exchange</em></div>
+                <pre class="case-code-note"><b>CONSTRAINT</b> quantity(OrderLine l) &lt; 0
+    <b>MESSAGE</b> 'Quantity cannot be negative';</pre>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-modules-section">
+        <div class="inner">
+            <div class="case-section-heading">
+                <p class="case-kicker">Declarative by design</p>
+                <h2>Six programming paradigms in one language</h2>
+                <p>lsFusion combines paradigms that usually live in different tools, so one language covers what normally sprawls into a stack.</p>
+            </div>
+            <div class="case-module-grid three">
+                <article class="case-module-card">
+                    <span>FN</span>
+                    <h3>Function-level</h3>
+                    <p>Pure functions without variables or side effects, a large set of operators to build them, and iteration over all values of a function.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>RX</span>
+                    <h3>Reactive</h3>
+                    <p>Calculated data is updated automatically and incrementally whenever the data it uses changes.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>EV</span>
+                    <h3>Event-driven</h3>
+                    <p>The control flow is split into small events whose order the platform builds itself, with rich means to see what exactly has changed.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>OOP</span>
+                    <h3>Object-oriented</h3>
+                    <p>Inheritance and polymorphism, including multiple inheritance and multiple polymorphism, encapsulation and optional explicit typing.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>CON</span>
+                    <h3>Constraint</h3>
+                    <p>Declarative rules instead of imperative checks: a change that breaks one is not saved, and the rules can also narrow the choices offered in the interface.</p>
+                </article>
+                <article class="case-module-card">
+                    <span>META</span>
+                    <h3>Meta</h3>
+                    <p>Code templates and code generation, both in the IDE and at runtime.</p>
+                </article>
+            </div>
+            <div class="case-module-note"><span>i</span><div><b>Not a visual builder.</b> There are no diagrams or metadata stores to keep in sync with the code: the model is the code. See how the approaches <a href="/compare">compare</a>.</div></div>
+        </div>
+    </section>
+
+    <section class="case-flow-section">
+        <div class="inner case-flow-grid">
+            <div class="case-flow-copy">
+                <p class="case-kicker">A standard engineering workflow</p>
+                <h2>Clone, code, review and deploy</h2>
+                <p>All elements of the system, from events to form design, are stored in plain text files. Teams use Git and code review, build with Maven or Gradle, and find any element by its file and line.</p>
+                <ul class="case-simple-list">
+                    <li>Ordinary code review on readable text diffs</li>
+                    <li>Extensions instead of forks: one module changes the classes and forms of another</li>
+                    <li>Java, SQL and HTTP when a task needs a lower level</li>
+                </ul>
+            </div>
+            <div class="case-flow-board">
+                <div class="case-flow-node n1"><span>GIT</span><div><strong>Clone</strong><small>a repository of .lsf modules</small></div></div>
+                <div class="case-flow-node n2"><span>IDE</span><div><strong>Develop</strong><small>IntelliJ IDEA plugin</small></div></div>
+                <div class="case-flow-node n3"><span>JAR</span><div><strong>Build</strong><small>Maven or Gradle</small></div></div>
+                <div class="case-flow-node n4"><span>RUN</span><div><strong>Deploy</strong><small>on your server or in Docker</small></div></div>
+                <div class="case-flow-core"><span><strong>Modules</strong><small>versioned code</small></span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-compare-section">
+        <div class="inner case-compare-grid">
+            <div class="case-compare-copy">
+                <p class="case-kicker">Two kinds of low-code</p>
+                <h2>A visual builder and code-first lsFusion</h2>
+                <p>Both promise less code. The difference is what your team owns afterwards. In lsFusion, the application model is plain-text source code it can read, review and change in Git.</p>
+            </div>
+            <div class="case-compare-panel" role="table" aria-label="A visual builder and code-first lsFusion">
+                <div class="case-compare-head" role="row"><span role="columnheader">Aspect</span><span role="columnheader">Typical visual low-code</span><span role="columnheader">Code-first lsFusion</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Source of truth</strong><span role="cell" data-label="Typical visual low-code">Models in a visual designer or a metadata store</span><span role="cell" data-label="Code-first lsFusion">Plain-text modules in Git</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Business logic</strong><span role="cell" data-label="Typical visual low-code">Visual flows plus scripts in another language</span><span role="cell" data-label="Code-first lsFusion">One declarative language for data, rules and UI</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Review and merge</strong><span role="cell" data-label="Typical visual low-code">Changes in generated or binary artifacts are hard to compare</span><span role="cell" data-label="Code-first lsFusion">Ordinary code review on text diffs</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Extensibility</strong><span role="cell" data-label="Typical visual low-code">Limited to the vendor’s components and extension points</span><span role="cell" data-label="Code-first lsFusion">Java, SQL, HTTP and JavaScript components</span></div>
+                <div class="case-compare-row" role="row"><strong role="rowheader">Platform source and license</strong><span role="cell" data-label="Typical visual low-code">Often closed or proprietary</span><span role="cell" data-label="Code-first lsFusion">Open source, LGPL v3, no license keys</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-fit-section">
+        <div class="inner">
+            <div class="case-section-heading center">
+                <p class="case-kicker">An honest fit check</p>
+                <h2>Is a code-first low-code platform right for you?</h2>
+            </div>
+            <div class="case-fit-grid">
+                <div class="case-fit-card yes">
+                    <h3>A strong fit when…</h3>
+                    <ul>
+                        <li>business logic is more complex than a collection of CRUD screens;</li>
+                        <li>developers need source control, modularity and repeatable environments;</li>
+                        <li>the system processes large sets of related data and transactions;</li>
+                        <li>you want the productivity of low-code without giving up extensibility.</li>
+                    </ul>
+                </div>
+                <div class="case-fit-card no">
+                    <h3>Probably not the first choice when…</h3>
+                    <ul>
+                        <li>the goal is a marketing or content website;</li>
+                        <li>only non-technical users should build the application visually;</li>
+                        <li>the project is a disposable form or a very small standalone dashboard;</li>
+                        <li>a specialized off-the-shelf product already matches the process exactly.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-steps-section">
+        <div class="inner case-steps-grid">
+            <div class="case-steps-copy">
+                <p class="case-kicker">Get started</p>
+                <h2>See the declarative approach in practice</h2>
+                <p>Open the online environment, follow the examples, or compare lsFusion with conventional development platforms.</p>
+            </div>
+            <ol class="case-steps">
+                <li><span>01</span><div><strong><a href="/try">Try lsFusion online</a></strong><small>Write and run code in the browser, with nothing to install</small></div><em>Online</em></li>
+                <li><span>02</span><div><strong><a href="https://docs.lsfusion.org/Examples/" target="_blank">Follow the examples</a></strong><small>Small applications built step by step</small></div><em>Docs</em></li>
+                <li><span>03</span><div><strong><a href="/compare">Compare approaches</a></strong><small>lsFusion next to other platforms, feature by feature</small></div><em>Compare</em></li>
+                <li><span>04</span><div><strong><a href="https://docs.lsfusion.org/IDE/" target="_blank">Install the IntelliJ IDEA plugin</a></strong><small>Completion, usage search and a debugger for .lsf code</small></div><em>IDE</em></li>
+                <li><span>05</span><div><strong><a href="https://github.com/lsfusion/platform" target="_blank">Read the source</a></strong><small>The platform and the IDE plugin are on GitHub</small></div><em>Open source</em></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="case-faq-section">
+        <div class="inner case-faq-grid">
+            <div class="case-section-heading">
+                <p class="case-kicker">Low-code questions</p>
+                <h2>Code-first low-code FAQ</h2>
+                <p><a href="https://docs.lsfusion.org/" target="_blank">Read the documentation</a></p>
+            </div>
+            <div class="case-faq-list">
+                <details open><summary>Is lsFusion a no-code platform?<span></span></summary><p>No. lsFusion is code-first low-code. Developers write a declarative model; the platform automates the repetitive application infrastructure around it.</p></details>
+                <details><summary>Is lsFusion really open source?<span></span></summary><p>Yes. The source code of the <a href="https://github.com/lsfusion" target="_blank">platform and the IntelliJ IDEA plugin</a> is public, and the platform is distributed under the <a href="https://opensource.org/license/lgpl-3-0" target="_blank">LGPL v3 license</a>.</p></details>
+                <details><summary>What applications is lsFusion designed for?<span></span></summary><p>Data-intensive business applications with complex rules, transactions, forms, permissions and integrations, such as ERP, WMS and custom internal systems. See the <a href="/erp-application-development-platform">ERP development platform</a> page.</p></details>
+                <details><summary>Can developers use Java or SQL?<span></span></summary><p>Yes. Java interoperability, SQL access and integration mechanisms are available when a project needs application-specific extensions.</p></details>
+                <details><summary>Can users change anything without a developer?<span></span></summary><p>Users set up the tables of any form themselves: they add filters and sorting, show, hide and reorder columns, group data and calculate sums. The application logic itself is written by developers.</p></details>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-final-cta">
+        <div class="inner case-final-row">
+            <div class="case-final-copy">
+                <p class="case-kicker">Low-code without hiding the code</p>
+                <h2>Try the declarative approach on a real task</h2>
+                <p>Open the online environment, or review how lsFusion compares with conventional application development platforms.</p>
+            </div>
+            <div class="case-actions">
+                <a href="/try" class="case-primary-action">Try online</a>
+                <a href="/compare" class="case-secondary-action">Compare approaches</a>
+            </div>
         </div>
     </section>
 </main>
@@ -293,6 +461,13 @@ FORM orders
                 <li><h3>Install</h3></li>
                 <li><a href="https://docs.lsfusion.org/Execution_auto/" target="_blank">Automatically</a></li>
                 <li><a href="https://docs.lsfusion.org/Execution_manual/" target="_blank">Manually</a></li>
+            </ul>
+            <ul>
+                <li><h3>Platform</h3></li>
+                <li><a href="/erp-application-development-platform">ERP platform</a></li>
+                <li><a href="/code-first-low-code-platform" class="active">Low-code platform</a></li>
+                <li><a href="/ai-ready-platform">AI-ready platform</a></li>
+                <li><a href="/web-application-development-platform">Web app platform</a></li>
             </ul>
             <ul>
                 <li><h3>Solutions</h3></li>
