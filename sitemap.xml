@@ -58,6 +58,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/erp-application-development-platform" />
   </url>
   <url>
+    <loc>https://lsfusion.org/ai-ready-platform</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/ai-ready-platform" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/ai-ready-platforma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/ai-ready-platform" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/web-application-development-platform</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/web-application-development-platform" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/platforma-razrabotki-veb-prilozhenij" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/web-application-development-platform" />
+  </url>
+  <url>
     <loc>https://lsfusion.org/ru/</loc>
     <lastmod>2026-08-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/" />
@@ -116,6 +130,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/erp-application-development-platform" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/platforma-razrabotki-erp" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/erp-application-development-platform" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/ai-ready-platforma</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/ai-ready-platform" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/ai-ready-platforma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/ai-ready-platform" />
+  </url>
+  <url>
+    <loc>https://lsfusion.org/ru/platforma-razrabotki-veb-prilozhenij</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsfusion.org/web-application-development-platform" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lsfusion.org/ru/platforma-razrabotki-veb-prilozhenij" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsfusion.org/web-application-development-platform" />
   </url>
   <url>
     <loc>https://lsfusion.org/ru/ed_materials</loc>
