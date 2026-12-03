@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TRJTB9CH');</script>
+<!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>lsFusion 与 ERP、RAD 及低代码平台对比</title>
+    <meta name="description" content="从开发速度、可扩展性、成本等方面，将 lsFusion 与 ERP 系统、数据库加界面、ORM 框架、RAD 工具和电子表格进行对比。" />
+
+    <link rel="canonical" href="https://lsfusion.org/zh/compare" />
+    <link rel="alternate" href="https://lsfusion.org/compare" hreflang="en" />
+    <link rel="alternate" href="https://lsfusion.org/ru/compare" hreflang="ru" />
+    <link rel="alternate" href="https://lsfusion.org/uk/compare" hreflang="uk" />
+    <link rel="alternate" href="https://lsfusion.org/pl/compare" hreflang="pl" />
+    <link rel="alternate" href="https://lsfusion.org/pt/compare" hreflang="pt" />
+    <link rel="alternate" href="https://lsfusion.org/es/compare" hreflang="es" />
+    <link rel="alternate" href="https://lsfusion.org/zh/compare" hreflang="zh" />
+    <link rel="alternate" href="https://lsfusion.org/fr/compare" hreflang="fr" />
+    <link rel="alternate" href="https://lsfusion.org/de/compare" hreflang="de" />
+    <link rel="alternate" href="https://lsfusion.org/by/compare" hreflang="be" />
+    <link rel="alternate" href="https://lsfusion.org/compare" hreflang="x-default" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="lsFusion" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="uk_UA" />
+    <meta property="og:locale:alternate" content="pl_PL" />
+    <meta property="og:locale:alternate" content="pt_PT" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="be_BY" />
+    <meta property="og:title" content="lsFusion 与 ERP、RAD 及低代码平台对比" />
+    <meta property="og:description" content="对比各平台的开发速度、可扩展性、可维护性、成本及其他能力。" />
+    <meta property="og:url" content="https://lsfusion.org/zh/compare" />
+    <meta property="og:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
+    <meta property="og:image:width" content="1731" />
+    <meta property="og:image:height" content="909" />
+    <meta property="og:image:alt" content="lsFusion——面向业务应用的开源平台" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="lsFusion 与 ERP、RAD 及低代码平台对比" />
+    <meta name="twitter:description" content="对比各平台的开发速度、可扩展性、可维护性、成本及其他能力。" />
+    <meta name="twitter:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
+    <meta name="twitter:image:alt" content="lsFusion——面向业务应用的开源平台" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+
+    <link href="/css/app.css" rel="stylesheet" type="text/css" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/imgs/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon/favicon_32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/imgs/favicon/favicon_16x16.png">
+    <link rel="icon" type="image/x-icon" href="/imgs/favicon/favicon.ico">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "lsFusion",
+          "item": "https://lsfusion.org/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "平台对比",
+          "item": "https://lsfusion.org/zh/compare"
+        }
+      ]
+    }
+    </script>
+
+
+</head>
+ <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TRJTB9CH"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<nav>
+    <div class="inner">
+        <h2><a href="/zh/" title="前往首页">lsFusion</a></h2>
+        <a class="menu-link" href="#menu">菜单</a>
+        <ul class="nav">
+            <li><a href="/zh/features">功能</a></li>
+            <li><a href="/zh/compare" class="active">对比</a></li>
+            <li><a href="https://docs.lsfusion.org/Install/" target="_blank" title="点击在新窗口中打开">安装</a></li>
+            <li><a href="https://docs.lsfusion.org" target="_blank" title="点击在新窗口中打开">学习</a></li>
+            <li><a href="/zh/support">支持</a></li>
+            <li><a href="/zh/solutions">解决方案</a></li>
+            <li id="languages">
+                <div class="language">
+                    <strong>中文</strong>
+                    <ul>
+                        <li><a href="/compare">En</a></li>
+                        <li><span class="current">中文</span></li>
+                        <li><a href="/es/compare">Es</a></li>
+                        <li><a href="/fr/compare">Fr</a></li>
+                        <li><a href="/pt/compare">Pt</a></li>
+                        <li><a href="/ru/compare">Ру</a></li>
+                        <li><a href="/de/compare">De</a></li>
+                        <li><a href="/pl/compare">Pl</a></li>
+                        <li><a href="/uk/compare">Ук</a></li>
+                        <li><a href="/by/compare">Бе</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<div id="compare-banner">
+    <p>通过充分发挥六种最先进编程范式的潜力，lsFusion 具备 ERP 平台的完备性，在声明性和性能上超越 SQL 平台，同时在灵活性和可扩展性上几乎不逊于 ORM 平台。<br /><br />这一切使 lsFusion 在预算和用户数量并非极其庞大的业务/Web 应用开发中，堪称一种“银弹”。</p>
+</div>
+
+<div class="inner">
+<!--    <h1><em>Why not</em> ... ?</h1>-->
+<!--    <nav class="external-links">-->
+<!--        <a href="#">Code templating and autogeneration</a>-->
+<!--        <a href="#">Lorem ipsum dolor sit</a>-->
+<!--        <a href="#" class="filter">Facilisi porttitor scelerisque a?</a>-->
+<!--        <a href="#" class="filter">Ultricies diam porttitor orci cursus</a>-->
+<!--    </nav>-->
+    <h1 id="start">
+        按<span class="dropdown" data-apply-to="compare">
+            <em>功能</em>
+            <ul>
+                <li class="active" val="features">功能</li>
+                <li val="non-functional requirements">非功能需求</li>
+                <li val="role">角色</li>
+            </ul>
+        </span><em>对比</em>
+
+        <a href="/zh/features">查看全部功能</a>
+    </h1>
+    <div id="compare" class="features">
+        <div id="features">
+<!--
+            <div class="mobile-header">
+                <span>
+                    Examples
+                </span>
+                <table id="comparetbl-header">
+                    <tbody>
+                    <tr>
+                        <td>Examples</td>
+                        <td>
+                            SAP
+                            <span class="info">
+                        <span>SAP supports both development styles: SQL by default and ORM for specific tasks (since it's less convenient in most cases).</span>
+                    </span>
+                        </td>
+                        <td>
+                            Dynamics AX, SAP
+                            <span class="info">
+                        <span>SAP supports both development styles: SQL by default and ORM for specific tasks (since it's less convenient in most cases).</span>
+                    </span>
+                        </td>
+                        <td>1C 8.2 or later</td>
+                        <td>Oracle + (Oracle Forms / ADF), MS SQL + (Wrms)</td>
+                        <td>Postgres, MySQL, Firebird</td>
+                        <td>Java Spring, J2EE, .NET</td>
+                        <td>MS Access, Foxpro, Delphi, 1C 8.1 or earlier</td>
+                        <td>Excel, Google Docs</td>
+                        <td>lsFusion</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+-->
+            <table id="comparetbl">
+        <thead>
+            <tr>
+                <th>名称</th>
+                <th>ERP</th>
+                <th colspan="2">RDBMS + UI</th>
+                <th>ORM + UI</th>
+                <th>RAD</th>
+                <th>电子表格</th>
+                <th>lsFusion</th>
+            </tr>
+            <tr>
+                <td>子类型</td>
+                <td></td>
+                <td>商业</td>
+                <td>免费</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>示例</td>
+                <td>
+                    SAP, MS Dynamics AX
+                </td>
+                <td>Oracle + (Oracle Forms / ADF), MS SQL + (Wrms)</td>
+                <td>Postgres, MySQL, Firebird</td>
+                <td>Java Spring, Odoo, J2EE, .NET</td>
+                <td>MS Access, Foxpro, Delphi, 1C 8.1 及以下</td>
+                <td>Excel, Google Docs</td>
+                <td>lsFusion</td>
+            </tr>
+        </thead>
+        <tbody>
+
+            <tr data-row-type="speed easy" data-id="1">
+                <td>统一的数据处理语言
+                    <span class="info"><span>平台中不存在<a href="https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch">对象关系阻抗失配</a>，也就是开发者不得不在“快速”的 SQL 查询和用“便捷”的命令式语言编写的代码之间不断取舍的问题。这两种方式被高度抽象并融为一体，彼此之间几乎没有界限。开发者始终在同一种范式下处理数据，至于这些工作如何执行、在哪里执行，则完全由平台自身负责。</span></span>
+                </td>
+                <td><span class="minus">-</span><span class="info"><span>尽管 4GL 语言（ABAP、C#、Foxpro 等）原生支持 SQL，但它们使用的仍然是关系代数中的概念，例如表、分组、连接等。</span></span></td>
+                <td><span class="minus">-</span><span class="info"><span>尽管 4GL 语言（ABAP、C#、Foxpro 等）原生支持 SQL，但它们使用的仍然是关系代数中的概念，例如表、分组、连接等。</span></span></td>
+                <td><span class="minus">-</span><span class="info"><span>尽管 4GL 语言（ABAP、C#、Foxpro 等）原生支持 SQL，但它们使用的仍然是关系代数中的概念，例如表、分组、连接等。</span></span></td>
+                <td><span class="minus">-</span><span class="info"><span>尽管 4GL 语言（ABAP、C#、Foxpro 等）原生支持 SQL，但它们使用的仍然是关系代数中的概念，例如表、分组、连接等。</span></span></td>
+                <td><span class="minus">-</span><span class="info"><span>尽管 4GL 语言（ABAP、C#、Foxpro 等）原生支持 SQL，但它们使用的仍然是关系代数中的概念，例如表、分组、连接等。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+
+            <tr data-row-type="speed easy usability" data-id="2">
+                <td>统一的界面范式
+                    <span class="info"><span>平台不把用户界面划分为交互式表单和报表。任何表单都可以同时包含输入数据和计算数据，并且既能以打印视图（类似传统报表）显示，也能以交互式（可编辑）视图显示。因此，用户不仅能看到做出决策所需的数据，还能通过同一个界面立即录入已做出的决策。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+
+            <tr data-row-type="speed easy" data-id="3">
+                <td>服务器访问客户端
+                    <span class="info"><span>平台不把业务逻辑划分为服务器端和客户端，因此开发者可以随时请求与用户进行模态交互。此时，平台会自动暂停当前操作，向用户发送请求，并在收到响应后立即恢复该操作。</span></span>
+                </td>
+                <td><span class="plus">+</span><span class="info"><span>仅在基于 4GL 语言的平台（SAP）中支持</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="productivity" data-id="4">
+                <td>No ORM, Yes SQL
+                    <span class="info"><span>当某个操作需要同时处理大量对象的数据时，平台会尽可能在数据库服务器上用单个查询完成处理（即一次处理所有对象）。同时，所有生成的查询都会根据数据库服务器的特性得到最大程度的优化。</span></span>
+                </td>
+                <td><span class="plusminus">+/-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="speed easy modul" data-id="5">
+                <td>数据变更事件
+                    <span class="info"><span>平台允许为任何数据（包括计算数据）的任何变更创建事件处理器。借助这一机制，可以显著提高所构建解决方案的模块化程度。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>触发器（事件）仅适用于物化在单个表（类）中的数据。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>触发器（事件）仅适用于物化在单个表（类）中的数据。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>触发器（事件）仅适用于物化在单个表（类）中的数据。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>触发器（事件）仅适用于物化在单个表（类）中的数据。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="productivity" data-id="6">
+                <td>动态物理模型
+                    <span class="info"><span>平台允许随时将系统中任何现有指标物化，添加新表或删除现有表，或者更改已物化指标在这些表中的位置。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>没有透明的数据物化——只能将对象及其字段映射到单键表（即包含两个或更多键的表只能直接通过 SQL 处理）。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>没有透明的数据物化——只能将对象及其字段映射到包含一个或两个键的表（即包含三个或更多键的表只能直接通过 SQL 处理）</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="speed easy entirety" data-id="7">
+                <td>任意数据的约束
+                    <span class="info"><span>平台允许对任何数据（包括计算数据）的值创建约束。所有这些约束（与事件一样）都是全局的，因此缺乏经验的用户或开发者无法通过错误的事务破坏它们。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>只能对基于单个表中物化数据的公式设置约束</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>只能对基于单个表中物化数据的公式设置约束</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+
+            <tr data-row-type="speed easy usability" data-id="8">
+                <td>全面的反应式更新
+                    <span class="info"><span>所有计算数据都会在其所使用的数据发生变化时自动更新。这条规则始终适用、处处适用，无论是显示交互式表单，还是仅仅在正在执行的操作中访问数据。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>仅在界面中涉及输入数据的特殊情况下具备。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>物化（索引）视图机制中具有一些反应式元素。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>物化（索引）视图机制中具有一些反应式元素。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>仅在界面中涉及输入数据的特殊情况下具备。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>仅在界面中涉及输入数据的特殊情况下具备。</span></span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+
+            <tr data-row-type="port" data-id="9">
+                <td>跨平台服务器
+                    <span class="info"><span>支持任何有 JVM 实现的操作系统，以及最流行的关系型数据库。</span></span>
+                </td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>没有能让查询适应特定数据库特性的优化器（例如，免费数据库缺少某些优化，如谓词下推、对自定义聚合函数和递归的各种处理等）。实际上，所有这些平台都只是把代码翻译成相应语法的转换器。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>没有能让查询适应特定数据库特性的优化器（例如，免费数据库缺少某些优化，如谓词下推、对自定义聚合函数和递归的各种处理等）。实际上，所有这些平台都只是把代码翻译成相应语法的转换器。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+
+            <tr data-row-type="port" data-id="10">
+                <td>开放的数据库结构
+                    <span class="info"><span>逻辑到数据库的映射完全透明，开发者可以完全掌控这一过程。没有自动生成的名称，也没有代理表。</span></span>
+                </td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+
+            <tr data-row-type="port" data-id="11">
+                <td>跨平台客户端
+                    <span class="info"><span>平台同时支持桌面客户端和 Web 客户端。与服务器一样，桌面客户端可以运行在任何有 JVM 实现的操作系统上。此外，由于组件采用相对（而非绝对）定位，它们在 Web 客户端中借助 CSS 原生渲染（无需 JavaScript），从而显著提升 Web 客户端界面的响应速度。另外，桌面客户端和 Web 客户端都不包含任何应用逻辑，这大大简化了它们的部署（即同一个客户端可用于任何逻辑）。</span></span>
+                </td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>取决于具体的界面。但不支持同时使用桌面版和 Web 版。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>取决于具体的界面。但不支持同时使用桌面版和 Web 版。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>取决于具体的界面。但不支持同时使用桌面版和 Web 版。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+
+            <tr data-row-type="speed easy openness" data-id="12">
+                <td>声明式处理外部格式
+                    <span class="info"><span>任何表单不仅可以交互式地展示给用户或打印出来，还可以导出为最流行的数据格式（JSON、XML、CSV、XLS、DBF 等）。这一过程是对称的——也可以将上述任一格式的文件中的数据导入回表单。两个过程都是完全声明式的，并且使用与界面相同的概念，这大大简化了与外部系统的交互。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>外部格式的处理严格采用命令式（仅在个别机制中略带声明式的特征，例如使用 WSDL 的 Web 服务远程调用中的 XML 处理），并且在独立的范式中进行（与界面无关）。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>外部格式的处理严格采用命令式（仅在个别机制中略带声明式的特征，例如使用 WSDL 的 Web 服务远程调用中的 XML 处理），并且在独立的范式中进行（与界面无关）。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>外部格式的处理严格采用命令式（仅在个别机制中略带声明式的特征，例如使用 WSDL 的 Web 服务远程调用中的 XML 处理），并且在独立的范式中进行（与界面无关）。</span></span></td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>层次结构格式（JSON 和 XML）的处理通常是声明式的，但在独立的范式中进行（与界面无关）。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>外部格式的处理严格采用命令式（仅在个别机制中略带声明式的特征，例如使用 WSDL 的 Web 服务远程调用中的 XML 处理），并且在独立的范式中进行（与界面无关）。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>外部格式的处理严格采用命令式（仅在个别机制中略带声明式的特征，例如使用 WSDL 的 Web 服务远程调用中的 XML 处理），并且在独立的范式中进行（与界面无关）。</span></span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+
+            <tr data-row-type="scalability safety" data-id="13">
+                <td>高效的客户端与服务器通信
+                    <span class="info"><span>客户端与服务器在物理层面的通信会尽量减少同步往返调用（即用户的每次操作只产生一对请求/响应，而且通常是异步的）。桌面客户端还会压缩所有传输的数据，并在必要时进行加密。在客户端与服务器通信时（桌面客户端通过 TCP/IP，Web 客户端通过 HTTP），平台提供送达保证——它会重新发送丢失的请求，并确保这些请求按正确顺序处理。凭借这些特性，平台即使在低带宽、不稳定或高延迟的通信信道上也能高效运行。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="openness universalism" data-id="14">
+                <td>透明集成
+                    <span class="info"><span>平台支持通过最常用的通用应用层协议（HTTP）访问系统，访问接口不仅支持执行某个操作（自动解析参数），还支持执行 lsFusion 代码（就像访问 SQL 服务器那样）。此外，平台在语言层面支持访问 SQL 服务器、其他 lsFusion 系统，以及通过 HTTP 访问任何外部系统等。而且，由于服务器本身以 Spring bean 的形式实现，您可以使用标准的 Spring IoC 容器管理其生命周期。凭借这些特性，lsFusion 不仅可以用作功能完备的开发平台，还可以用作数据库，甚至用作 Java 库。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>不支持像 SQL 服务器那样执行代码。所有通信要么通过 HTTP 进行（不解析任何参数），要么通过 WSDL（XML）进行（解析参数）。不能作为库加载。</span></span></td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>不能作为库加载。</span></span></td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>不能作为库加载。</span></span></td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>不支持像 SQL 服务器那样执行代码。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="entirety scalability" data-id="15">
+                <td>ACID 中的 C 与 I，开箱即用
+                    <span class="info"><span>平台能够将应用服务器的状态安全地回滚到任一事务开始时的状态。这样就可以使用现代 SQL 服务器原生的完整性保障工具，不仅能在为高并发环境开发系统时显著减少工作量、降低人为出错的概率，还能大大提高此类系统的可扩展性（前提是使用多版本数据库管理系统）。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="openness universalism" data-id="16">
+                <td>透明接入 Java 库 / SQL 函数
+                    <span class="info"><span>应用服务器运行在 Java 虚拟机（JVM）上，因此可以接入现有的众多 Java 库中的任何一个。只需用 Java 编写自己的操作，在平台中注册，然后就能像使用其他任何用平台语言编写的操作一样使用它。同样，您也可以透明地使用所用数据库服务器的自定义 SQL 函数。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="speed supportability modul" data-id="17">
+                <td>一切皆代码
+                    <span class="info"><span>从事件到表单设计，系统的所有元素都用 lsFusion 语言编写，并保存在纯文本文件中（不存在任何结构未知的共享存储库）。因此，在处理项目时可以使用流行的版本控制系统（Git、Subversion）和项目构建工具（Maven、Gradle、IDE 内置的构建工具）。此外，这种方式还简化了所开发系统的维护和部署，因为它让您一方面可以用普通的文本编辑器查看逻辑，并在必要时快速修改；另一方面可以通过文件及文件中的行号，轻松定位系统中的任何元素。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>表单和其他元数据（表、账簿等）通常以交互方式创建，并以二进制形式存储在共享存储库或文件中（虽然可以导出，但不能导出为 XML 这类便于编辑/查看的格式）。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>理论上，数据库确实允许像对待代码一样处理数据库结构——可以创建带有“CREATE OR REPLACE”标记和/或带版本号及 ADD/DELETE 命令的脚本，然后记录数据库的上一个版本，以便在版本之间部署或回滚变更；但默认情况下，这并不是数据库本身的一部分，需要开发者自行组织。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>理论上，数据库确实允许像对待代码一样处理数据库结构——可以创建带有“CREATE OR REPLACE”标记和/或带版本号及 ADD/DELETE 命令的脚本，然后记录数据库的上一个版本，以便在版本之间部署或回滚变更；但默认情况下，这并不是数据库本身的一部分，需要开发者自行组织。</span></span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="speed" data-id="18">
+                <td>低代码语言
+                    <span class="info"><span>平台允许将元素名称归入命名空间，并在查找元素时优先考虑同一命名空间中的名称。在大多数情况下，只需指定所查找元素的“短”名称，代码因此更简洁、更易读。此外，还可以在代码中为每个参数指定类，查找元素时也会考虑这个类（即支持显式类型声明）。这不仅让代码更短、更简单，还能带来早期错误检测、智能自动补全以及许多其他实用功能。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>数据库支持命名空间，但不支持显式类型声明（因为它们处理的是表而不是函数，也就是说根本不支持任何参数）。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>数据库支持命名空间，但不支持显式类型声明（因为它们处理的是表而不是函数，也就是说根本不支持任何参数）。</span></span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="speed" data-id="19">
+                <td>强大的 IDE
+                    <span class="info"><span>基于 IntelliJ IDEA 的 IDE，提供开发者所需的一切：引用搜索、代码/错误高亮、智能自动补全、快速跳转到声明、类结构、元素重命名、引用树、数据变更断点、调试器以及许多其他功能。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span></td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>通常使用两种不同的专用 IDE（一种用于客户端，另一种用于数据库服务器），因此这些 IDE 完全不支持服务器与客户端之间的调用（即在引用查找、重命名等功能中都看不到这些调用）。</span></span></td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>通常使用两种不同的专用 IDE（一种用于客户端，另一种用于数据库服务器），因此这些 IDE 完全不支持服务器与客户端之间的调用（即在引用查找、重命名等功能中都看不到这些调用）。</span></span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minusplus">-/+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="speed modul" data-id="20">
+                <td>元编程
+                    <span class="info"><span>想创建自己的高层运算符，或者只是不知道如何将逻辑通用化，却又想复用它？平台全面支持自动代码生成，服务器端和 IDE 端均可。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="scalability" data-id="21">
+                <td>三层架构
+                    <span class="info"><span>平台在应用服务器上执行系统逻辑中的命令式部分（即与数据修改相关的一切），在数据库服务器上执行声明式部分（即与数据计算相关的一切）。这种分离简化了所开发系统的扩展；而且由于这些服务器上的负载性质不同，还增强了系统的容错能力（例如，在应用服务器上使用 swap 比在数据库服务器上危险得多）。</span></span>
+                </td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>从技术上讲，第三层（应用服务器）由 Web 客户端或数据库服务器来实现。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>从技术上讲，第三层（应用服务器）由 Web 客户端或数据库服务器来实现。</span></span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="scalability" data-id="22">
+                <td>集群
+                    <span class="info"><span>由于应用服务器之间没有任何共享数据，您可以根据需要轻松增加应用服务器。此外，平台还能在数据库服务器之间异步传输用户数据，从而在它们之间动态分配负载。例如，如果要向数据库写入数据（因而需要 ACID），就在主服务器上处理，其他情况则在负载最低的从服务器上处理。</span></span>
+                </td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>除数据库之外，锁管理器是又一个瓶颈和潜在故障点，这也增加了集群的难度。</span></span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minusplus">-/+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="modul" data-id="23">
+                <td>扩展
+                    <span class="info"><span>借助扩展技术，开发者可以在一个模块中扩展另一个模块的功能（例如修改在另一个模块中创建的表单或类）。这一机制让您构建的解决方案模块化程度大大提高。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="usability productivity" data-id="24">
+                <td>异步
+                    <span class="info"><span>平台会尽可能异步地执行所有操作（即不等操作完成就把控制权交还给用户）。例如，大多数输入操作和本地事件处理都属于此类操作。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="modul" data-id="25">
+                <td>多态与聚合
+                    <span class="info"><span>平台支持继承（包括多重继承）和多态（同样包括多重多态）。如果出于某种原因继承还不够用，平台还提供了聚合机制，它与继承相结合，几乎可以实现任何多态逻辑。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>仅支持表（对象类）的单继承和单一多态。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>仅支持表（对象类）的单继承和单一多态。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>仅支持表（对象类）的单继承和单一多态。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>仅支持表（对象类）的单继承和单一多态。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="usability" data-id="26">
+                <td>所见即所得
+                    <span class="info"><span>平台开箱即提供大量所见即所得功能。例如，用户可以编辑看到的任何数据，并能一次性对所有可见对象进行编辑（批量编辑），可以复制粘贴（例如从 Excel 粘贴），可以合并/撤销/保存所做的更改，还能完成许多在 Excel 中习惯做的其他事情。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="internationalization" data-id="27">
+                <td>国际化
+                    <span class="info"><span>在任何字符串字面量（例如元素标题或字符串常量）中，平台都允许使用（写在括号中的）标识符，并可为这些标识符设置不同语言的文本。这样，当访问该字面量时，平台会根据触发此次访问的用户的语言设置，自动对其进行本地化。</span></span>
+                </td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="usability productivity" data-id="28">
+                <td>追溯修改
+                    <span class="info"><span>平台允许用户修改任何先前录入的数据（例如修正录入错误），并且只更新真正需要更新的数据，无需成千上万次相关的冲销操作、漫长的重新过账，也无需对数据库加全局锁。此外，平台允许同时编辑同一份数据（例如同一张单据），在数据量很大或需要快速录入时，这一点可能至关重要。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="supportability" data-id="29">
+                <td>完善的管理工具
+                    <span class="info"><span>平台提供一整套管理工具：解释器——执行 lsFusion 代码；进程监视器——获取当前进程的信息（例如调用开始时间、调用栈、用户等）；调度器——按指定时间或周期执行操作；性能分析器——测量为所有用户或指定用户执行的所有操作的性能（构建调用图、统计应用服务器和数据库服务器各自的耗时等）；聊天工具——用于系统内的通知以及与用户的沟通；还有大量日志——连接日志、错误日志等。</span></span>
+                </td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minusplus">-/+</span>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="usability productivity" data-id="30">
+                <td>先进的交互式界面
+                    <span class="info"><span>与用户交互时，平台不仅能以单个对象和列表的形式显示任何数据，还能以树的形式显示，包括扁平（“嵌套”）树和递归树（例如分类目录）。此外，如果信息过多，平台还允许将表单的各个区块归入文件夹（标签页）和带名称的可折叠容器。在这种情况下，用户看不到的数据不会被读取或计算（例如，所有列表默认都是动态的，即最初只读取有限数量的对象，其余对象会随着表格中当前对象的变化而读取）。</span></span>
+                </td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>树只能是递归树，并且只适用于显式（非计算得出的）层次结构。动态列表需要通过编写专门的查询手动实现。</span></span></td>
+                <td><span class="minusplus">-/+</span><span class="info"><span>树只能是递归树，并且只适用于显式（非计算得出的）层次结构。动态列表需要通过编写专门的查询手动实现。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plusminus">+/-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="safety" data-id="31">
+                <td>安全策略
+                    <span class="info"><span>灵活的安全策略允许在表单级别以及具体操作/指标级别定义数据访问限制。此时，用户不仅看不到这些数据，甚至不会知道它们的存在。</span></span>
+                </td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="openness universalism" data-id="32">
+                <td>开放源代码
+                    <span class="info"><span>平台和 IDE 的开源代码让开发者能够从内部研究平台的行为，创建拉取请求或自定义构建，还能将所开发的解决方案授权用于安全要求严格的环境。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="usability" data-id="33">
+                <td>用户可深度定制
+                    <span class="info"><span>用户可以自定义任何表单，例如添加自定义筛选和排序规则，添加/删除列或调整列的顺序。此外，用户还可以在任何表单上进行基本分析——对看到的数据分组，计算合计/最大值和其他聚合值。除了界面设置之外，用户还可以添加日志记录、必填控制、任何数据（包括计算数据）变更的通知等。</span></span>
+                </td>
+                <td><span class="plusminus">+/-</span><span class="info"><span>仅支持基本的界面设置（设计、筛选、排序）。</span></span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plusminus">+/-</span><span class="icon-plusminus"></span><span class="info"><span>仅支持基本的界面设置（设计、筛选、排序）。</span></span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+            <tr data-row-type="cost" data-id="34">
+                <td>自由许可证
+                    <span class="info"><span>平台采用 LGPL v3 许可证，允许您按自己的意愿自由地使用、分发和修改平台。</span></span>
+                </td>
+                <td><span class="minus">-</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="plus">+</span></td>
+                <td><span class="minus">-</span></td>
+                <td><span class="plus">+</span></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="10">
+                    <div>
+                        <span class="plus">+</span>是
+                    </div>
+                    <div>
+                        <span class="plusminus">+/-</span>有限制
+                    </div>
+                    <div>
+                        <span class="minusplus">-/+</span>特定情况下
+                    </div>
+                    <div>
+                        <span class="minus">-</span>否
+                    </div>
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+        </div>
+        <div id="non-functionalrequirements">
+            <table id="requirementstbld">
+                <thead>
+                <tr>
+                    <th>非功能需求</th>
+                    <th>ERP</th>
+                    <th>RDBMS + UI</th>
+                    <th>ORM + UI</th>
+                    <th>RAD</th>
+                    <th>电子表格</th>
+                    <th>lsFusion</th>
+                </tr>
+
+                <tr>
+                    <td>示例</td>
+                    <td>SAP, MS Dynamics AX</td>
+                    <td>Oracle, MS SQL, Postgres + UI (Java, .Net, Delphi)</td>
+                    <td>Java Spring, Odoo, .NET</td>
+                    <td>MS Access, Foxpro, Delphi</td>
+                    <td>Excel, Google Docs</td>
+                    <td>lsFusion</td>
+                </tr>
+                <tr>
+                    <td>常见系统类型</td>
+                    <td>处理结构化数据的多功能低负载系统</td>
+                    <td>处理结构化数据的多功能高负载系统</td>
+                    <td>专用的超高负载系统</td>
+                    <td>处理结构化数据的专用低负载系统</td>
+                    <td>处理非结构化数据的专用低负载系统</td>
+                    <td>任何处理结构化数据的系统（超高负载系统除外）</td>
+                </tr>
+                <tr>
+                    <td>常见行业</td>
+                    <td>业务应用（制造、批发）</td>
+                    <td>业务应用（银行、零售）</td>
+                    <td>Web 应用（网站、在线服务、门户）</td>
+                    <td>业务应用</td>
+                    <td>任何行业</td>
+                    <td>任何行业</td>
+                </tr>
+
+                </thead>
+                <tbody>
+                <tr data-row-type="busi develop all">
+                    <td>开发速度</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="busi develop all">
+                    <td>开发简便性</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="develop user all">
+                    <td>模块化</td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>1</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="develop all">
+                    <td>灵活性</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="middle"><span>7</span></td>
+                    <td class="plus"><span>10</span></td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="middle"><span>7</span></td>
+                </tr>
+                <tr data-row-type="admin busi all">
+                    <td>可移植性</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="plus"><span>9</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="admin all">
+                    <td>可维护性</td>
+                    <td class="plus"><span>8</span></td>
+                    <td class="middle"><span>6</span></td>
+                    <td class="middle"><span>6</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="develop all">
+                    <td>开放性</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="middle"><span>7</span></td>
+                    <td class="plus"><span>10</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="user all">
+                    <td>易用性</td>
+                    <td class="middle"><span>6</span></td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="middle"><span>7</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="user busi all">
+                    <td>性能</td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="plus"><span>9</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="admin develop user all">
+                    <td>完整性</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="middle"><span>7</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="admin user busi all">
+                    <td>可扩展性</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="middle"><span>6</span></td>
+                    <td class="plus"><span>10</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="plus"><span>8</span></td>
+                </tr>
+                <tr data-row-type="busi all">
+                    <td>安全性</td>
+                    <td class="plus"><span>8</span></td>
+                    <td class="plus"><span>8</span></td>
+                    <td class="middle"><span>6</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="busi all">
+                    <td>国际化</td>
+                    <td class="plus"><span>10</span></td>
+                    <td class="middle"><span>6</span></td>
+                    <td class="plus"><span>10</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr data-row-type="busi all">
+                    <td>成本</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="middle"><span>6</span></td>
+                    <td class="plus"><span>10</span></td>
+                    <td class="plus"><span>8</span></td>
+                    <td class="plus"><span>8</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+        <div id="role">
+            <table id="roletbl">
+                <thead>
+                <tr>
+                    <th>非功能需求</th>
+                    <th>ERP</th>
+                    <th>RDBMS + UI</th>
+                    <th>ORM + UI</th>
+                    <th>RAD</th>
+                    <th>电子表格</th>
+                    <th>lsFusion</th>
+                </tr>
+                <tr>
+                    <td>示例</td>
+                    <td>SAP, MS Dynamics AX</td>
+                    <td>Oracle, MS SQL, Postgres + UI (Java, .Net, Delphi)</td>
+                    <td>Java Spring, Odoo, .NET</td>
+                    <td>MS Access, Foxpro, Delphi</td>
+                    <td>Excel, Google docs</td>
+                    <td>lsFusion</td>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>面向开发者</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr>
+                    <td>面向管理员</td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>2</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr>
+                    <td>面向用户</td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                <tr>
+                    <td>面向企业</td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="minus"><span>3</span></td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="minus"><span>4</span></td>
+                    <td class="middle"><span>5</span></td>
+                    <td class="plus"><span>10</span></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="inner">
+        <nav>
+            <ul>
+                <li><h3>试用</h3></li>
+                <li><a href="/zh/try">在线</a></li>
+                <li><a href="https://docs.lsfusion.org/Development_auto/" target="_blank">本地</a></li>
+            </ul>
+            <ul>
+                <li><h3>学习</h3></li>
+                <li><a href="https://docs.lsfusion.org/Paradigm/" target="_blank">范式</a></li>
+                <li><a href="https://docs.lsfusion.org/Examples/" target="_blank">示例</a></li>
+                <li><a href="https://www.youtube.com/playlist?list=PL8FG-RmfUn1Oc30Vaw1Em3DeSzV5ElQ43" target="_blank">视频教程</a></li>
+            </ul>
+            <ul>
+                <li><h3>安装</h3></li>
+                <li><a href="https://docs.lsfusion.org/Execution_auto/" target="_blank">自动安装</a></li>
+                <li><a href="https://docs.lsfusion.org/Execution_manual/" target="_blank">手动安装</a></li>
+            </ul>
+            <ul>
+                <li><h3>平台</h3></li>
+                <li><a href="/zh/erp-kaifa-pingtai">ERP 平台</a></li>
+                <li><a href="/zh/di-daima-pingtai">低代码平台</a></li>
+                <li><a href="/zh/ai-jiuxu-pingtai">AI 就绪平台</a></li>
+                <li><a href="/zh/web-yingyong-kaifa-pingtai">Web 应用平台</a></li>
+            </ul>
+            <ul>
+                <li><h3>解决方案</h3></li>
+                <li><a href="https://mycompany.lsfusion.org/zh/" target="_blank">MyCompany</a></li>
+                <li><a href="https://lsfusion-erp.com/" target="_blank">lsFusion ERP</a></li>
+                <li><a href="https://lsfusion-erp.com/modules.html#wms" target="_blank">LSF WMS</a></li>
+                <li><a href="/zh/solutions">更多解决方案</a></li>
+            </ul>
+            <ul class="social">
+                <li><h3>社交媒体</h3></li>
+                <li class="git"><a href="https://github.com/lsfusion" target="_blank">Github</a></li>
+                <li class="blog"><a href="https://habr.com/en/company/lsfusion/blog/" target="_blank">博客</a></li>
+                <li class="ln"><a href="https://www.linkedin.com/company/lsfusion/" target="_blank">LinkedIn</a></li>
+            </ul>
+            <ul class="community">
+                <li><h3>社区</h3></li>
+                <li class="tel"><a href="https://t.me/lsfusion_official" target="_blank">Telegram</a></li>
+                <li class="git"><a href="https://github.com/lsfusion/platform/issues" target="_blank">Github Issues</a></li>
+                <li class="sl"><a href="https://join.slack.com/t/lsfusion/shared_invite/zt-2klihpl2q-h6ol~nDRPky~O1uHC14Dwg" target="_blank">Slack</a></li>
+                <li class="st"><a href="https://stackoverflow.com/questions/tagged/lsfusion" target="_blank">StackOverflow</a></li>
+                <li class="em"><a href="mailto:info@lsfusion.org">Email</a></li>
+            </ul>
+        </nav>
+        <div id="absfooter">
+            <p id="copyright">&copy; <script>document.write((new Date()).getFullYear())</script> lsFusion Foundation</p>
+            <ul><li><a href="mailto:info@lsfusion.org">报告错误</a></li></ul>
+        </div>
+    </div>
+</footer>
+
+<script
+        src="https://code.jquery.com/jquery-2.2.4.min.js"
+        integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
+        crossorigin="anonymous"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

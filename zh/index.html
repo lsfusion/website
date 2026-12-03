@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TRJTB9CH');</script>
+<!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>lsFusion——面向业务应用的开源低代码平台</title>
+    <meta name="description" content="使用 lsFusion 构建 ERP、内部工具和数据密集型业务应用：这是一个基于 JVM 的开源平台，原生采用 SQL 处理数据，并提供 Web 客户端和桌面客户端。" />
+
+    <link rel="canonical" href="https://lsfusion.org/zh/" />
+    <link rel="alternate" href="https://lsfusion.org/" hreflang="en" />
+    <link rel="alternate" href="https://lsfusion.org/ru/" hreflang="ru" />
+    <link rel="alternate" href="https://lsfusion.org/uk/" hreflang="uk" />
+    <link rel="alternate" href="https://lsfusion.org/pl/" hreflang="pl" />
+    <link rel="alternate" href="https://lsfusion.org/pt/" hreflang="pt" />
+    <link rel="alternate" href="https://lsfusion.org/es/" hreflang="es" />
+    <link rel="alternate" href="https://lsfusion.org/zh/" hreflang="zh" />
+    <link rel="alternate" href="https://lsfusion.org/fr/" hreflang="fr" />
+    <link rel="alternate" href="https://lsfusion.org/de/" hreflang="de" />
+    <link rel="alternate" href="https://lsfusion.org/by/" hreflang="be" />
+    <link rel="alternate" href="https://lsfusion.org/" hreflang="x-default" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="lsFusion" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="uk_UA" />
+    <meta property="og:locale:alternate" content="pl_PL" />
+    <meta property="og:locale:alternate" content="pt_PT" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="be_BY" />
+    <meta property="og:title" content="lsFusion——面向业务应用的开源低代码平台" />
+    <meta property="og:description" content="用一种声明式语言构建 ERP、内部工具和数据密集型业务应用。" />
+    <meta property="og:url" content="https://lsfusion.org/zh/" />
+    <meta property="og:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
+    <meta property="og:image:width" content="1731" />
+    <meta property="og:image:height" content="909" />
+    <meta property="og:image:alt" content="lsFusion——面向业务应用的开源平台" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="lsFusion——面向业务应用的开源低代码平台" />
+    <meta name="twitter:description" content="用一种声明式语言构建 ERP、内部工具和数据密集型业务应用。" />
+    <meta name="twitter:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
+    <meta name="twitter:image:alt" content="lsFusion——面向业务应用的开源平台" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+    <link rel="preload" href="/imgs/home/header_bg.svg" as="image" type="image/svg+xml" media="(min-width: 1110px)" fetchpriority="high">
+    <link rel="preload" href="/imgs/home/header_bg_m.svg" as="image" type="image/svg+xml" media="(max-width: 1109px)" fetchpriority="high">
+
+    <link href="/css/app.css" rel="stylesheet" type="text/css" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/imgs/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon/favicon_32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/imgs/favicon/favicon_16x16.png">
+    <link rel="icon" type="image/x-icon" href="/imgs/favicon/favicon.ico">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://lsfusion.org/#organization",
+          "name": "lsFusion Foundation",
+          "url": "https://lsfusion.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://lsfusion.org/imgs/favicon/apple-touch-icon.png"
+          },
+          "sameAs": [
+            "https://github.com/lsfusion",
+            "https://www.linkedin.com/company/lsfusion/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://lsfusion.org/#website",
+          "name": "lsFusion",
+          "url": "https://lsfusion.org/",
+          "publisher": {
+            "@id": "https://lsfusion.org/#organization"
+          },
+          "inLanguage": [
+            "en",
+            "ru",
+            "uk",
+            "pl",
+            "pt",
+            "es",
+            "zh",
+            "fr",
+            "de",
+            "be"
+          ]
+        },
+        {
+          "@type": [
+            "SoftwareApplication",
+            "DeveloperApplication"
+          ],
+          "@id": "https://lsfusion.org/#software",
+          "name": "lsFusion",
+          "url": "https://lsfusion.org/zh/",
+          "description": "开源低代码平台，用一种声明式语言开发数据密集型业务应用。",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Windows, Linux, macOS",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "license": "https://www.gnu.org/licenses/lgpl-3.0.html",
+          "publisher": {
+            "@id": "https://lsfusion.org/#organization"
+          },
+          "sameAs": [
+            "https://github.com/lsfusion",
+            "https://docs.lsfusion.org/"
+          ]
+        },
+        {
+          "@type": "VideoObject",
+          "@id": "https://lsfusion.org/#overview-video-en",
+          "name": "lsFusion - the most declarative business application development platform ever",
+          "description": "An overview of lsFusion and its declarative approach to developing business applications.",
+          "thumbnailUrl": "https://i.ytimg.com/vi/T4zX1gGNo-0/hqdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/T4zX1gGNo-0",
+          "contentUrl": "https://www.youtube.com/watch?v=T4zX1gGNo-0",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://lsfusion.org/#organization"
+          }
+        }
+      ]
+    }
+    </script>
+
+</head>
+ <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TRJTB9CH"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<nav>
+    <div class="inner">
+        <h2><a href="/zh/" title="前往首页">lsFusion</a></h2>
+        <a class="menu-link" href="#menu">菜单</a>
+        <ul class="nav">
+            <li><a href="/zh/features">功能</a></li>
+            <li><a href="/zh/compare">对比</a></li>
+            <li><a href="https://docs.lsfusion.org/Install/" target="_blank" title="点击在新窗口中打开">安装</a></li>
+            <li><a href="https://docs.lsfusion.org" target="_blank" title="点击在新窗口中打开">学习</a></li>
+            <li><a href="/zh/support">支持</a></li>
+            <li><a href="/zh/solutions">解决方案</a></li>
+            <li id="languages">
+                <div class="language">
+                    <strong>中文</strong>
+                    <ul>
+                        <li><a href="/">En</a></li>
+                        <li><span class="current">中文</span></li>
+                        <li><a href="/es/">Es</a></li>
+                        <li><a href="/fr/">Fr</a></li>
+                        <li><a href="/pt/">Pt</a></li>
+                        <li><a href="/ru/">Ру</a></li>
+                        <li><a href="/de/">De</a></li>
+                        <li><a href="/pl/">Pl</a></li>
+                        <li><a href="/uk/">Ук</a></li>
+                        <li><a href="/by/">Бе</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<header id="homeheader">
+    <div class="inner">
+        <h1>
+            <em class="sp">史上最具声明性</em>的<br />
+            <span data-textswitcher="Web ">业务</span>应用开发<span data-textswitcher="语言">平台</span>
+        </h1>
+        <p>大幅加快并简化解决方案的开发与定制。显著提升其性能、模块化程度和完整性。对于复杂解决方案，最高可达 10 倍。而且它是开源的。</p>
+        <nav>
+            <a href="/zh/try">在线试用</a>
+            <a href="https://demo.lsfusion.org/mycompany/?locale=zh" target="_blank" title="点击在新窗口中查看">演示应用</a>
+            <a href="https://github.com/lsfusion" target="_blank" title="点击在新窗口中查看">GitHub</a>
+        </nav>
+        <div id="home-videos">
+            <ul>
+                <li><a href="https://www.youtube.com/watch?v=T4zX1gGNo-0" data-youtubeid="T4zX1gGNo-0" target="_blank" title="点击观看视频" class="video">lsFusion——史上最具声明性的 Web/业务应用开发平台</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<div class="inner">
+    <ul class="home-links1" id="blog">
+        <li>
+            <a href="https://habr.com/ru/company/lsfusion/blog/" target="_blank" class="inner" title="点击阅读我们的博客">
+                <strong>博客</strong>
+                <span>在这里，您可以阅读有关平台的各类文章，了解它的新功能，并就 lsFusion 的方方面面展开讨论。</span>
+            </a>
+        </li>
+        <li>
+            <a href="https://docs.lsfusion.org/Learning_materials/" target="_blank" class="inner" title="点击阅读我们的文档">
+                <strong>如何使用？</strong>
+                <span>在这里，您可以找到用 lsFusion 编写的简单现成应用示例，并了解如何用 lsFusion 解决常见问题。</span>
+            </a>
+        </li>
+    </ul>
+    <h2>基于<em class="sp">最先进</em>的编程范式</h2>
+    <ul class="home-links2">
+        <li>
+            <div class="inner">
+                <h4>函数级编程</h4>
+                <p>没有变量和副作用的纯函数。用于构建这些函数的运算符虽然有限，但为数众多。可以对函数的所有取值进行迭代。</p>
+            </div>
+        </li>
+        <li>
+            <div class="inner">
+                <h4>反应式编程</h4>
+                <p>任何数据，只要它所使用的其他任何数据发生变化，都会自动、增量地更新。</p>
+            </div>
+        </li>
+        <li>
+            <div class="inner">
+                <h4>事件驱动编程</h4>
+                <p>控制流被拆分为一组细小的事件，其执行顺序由平台自动确定。提供丰富的手段，获取事件之间究竟发生了哪些变化。</p>
+            </div>
+        </li>
+        <li>
+            <div class="inner">
+                <h4>面向对象编程</h4>
+                <p>继承与多态，包括多重继承和多重多态。丰富的封装能力。可选的显式类型声明。</p>
+            </div>
+        </li>
+        <li>
+            <div class="inner">
+                <h4>约束编程</h4>
+                <p>用声明式规则代替命令式检查。这些规则永远不会被违反，还可用于自动构建所需的界面。</p>
+            </div>
+        </li>
+        <li>
+            <div class="inner">
+                <h4>元编程</h4>
+                <p>代码模板化与自动生成。既可在 IDE 中进行，也可在运行时进行。</p>
+            </div>
+        </li>
+    </ul>
+
+    <h2>
+        <em class="sp">为什么</em><span class="dropdown" data-apply-to="home-links3">
+            <em>您</em>
+            <ul>
+                <li class="active" val="you">您</li>
+                <li val="developer">开发者</li>
+                <li val="administrator">管理员</li>
+                <li val="user">用户</li>
+                <li val="business">企业</li>
+            </ul>
+        </span>应该选择 lsFusion？
+    </h2>
+    <ul class="home-links3 everyone" id="home-links3">
+        <li>
+            <h2 class="inner">
+                <strong>快速开发</strong>
+                <span><span class="business">开发和上线新功能只需数小时，而不是数周。比以往任何时候都快。</span><span class="developer">一套开箱即用的中型 ERP 系统仅有 2.5 万行代码。基于 IntelliJ IDEA 的全功能 IDE。非常适合敏捷开发。</span></span>
+                <a href="/zh/features#develop_rapidly">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>轻松开发</strong>
+                <span><span class="developer">无需学习数十种范式和语言，也无需在过程与查询、客户端与服务器、表单与报表、OLTP 与 OLAP 之间不断抉择。一种范式。一种语言。所有内容一次开发完成，</span><span class="administrator">一步即可安装。</span><span class="business">入门门槛前所未有地低。</span></span>
+                <a href="/zh/features#develop_simply">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>任意复杂度</strong>
+                <span><span class="developer">从 CRUD 到 ERP。近乎完美的模块化。并行开发。复用代码。</span>只交付<span class="user">真正需要的功能。</span></span>
+                <a href="/zh/features#any_complexity">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>任意数据量</strong>
+                <span>数十亿条记录。TB 级数据。NoORM，YesSQL。<span class="business">各个层面的大量优化器能充分发挥您现有基础设施的潜力，</span>并确保<span class="user">即使数据量很大，响应时间也能降到最低。</span></span>
+                <a href="/zh/features#any_amount_of_data">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>任意用户数量</strong>
+                <span><span class="user">极致的并发能力。</span><span class="administrator user business">高容错性</span><span class="business">和可扩展性。</span>数千名并发用户<span class="administrator">共用同一个数据库。</span></span>
+                <a href="/zh/features#any_number_of_users">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>任意基础设施</strong>
+                <span><span class="administrator business">任意操作系统。任意关系型数据库。Web 或桌面。</span><span class="business">任意通信渠道。即使带宽只有 1MB/s，也能支持数百名并发用户。云就绪。</span></span>
+                <a href="/zh/features#any_infrastructure">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>信赖系统</strong>
+                <span><span class="developer">开箱即用的 <a href="https://en.wikipedia.org/wiki/ACID" target="_blank">ACID</a>。无需手动加锁或管理事务。所有约束和事件都是全局的。高度声明式。</span><span class="administrator user">无论遇到<a href="https://en.wikipedia.org/wiki/Race_condition" target="_blank">竞态条件</a>、硬件故障还是开发者失误，数据都能保持最大程度的一致。</span></span>
+                <a href="/zh/features#trust_the_system">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>掌控系统</strong>
+                <span><span class="administrator">解释器。进程监视器。性能分析器。调度器。聊天。大量日志。随时了解系统状况，尽快解决任何问题。</span></span>
+                <a href="/zh/features#manage_the_system">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>与系统交互</strong>
+                <span><span class="developer">开放的数据存储结构。透明的集成接口。开源软件。基于全球最流行的技术构建。</span></span>
+                <a href="/zh/features#communicate_with_the_system">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>拥有系统</strong>
+                <span>LGPL v3 许可证。<span class="business">自由使用和分发。</span><span class="administrator">没有许可证密钥，也没有 DRM。</span><span class="developer">允许修改平台。</span><span class="business">免受专利困扰。免费。</span></span>
+                <a href="/zh/features#own_the_system">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>扩展系统</strong>
+                <span><span class="user">无需开发者参与，即可充分利用所有用户界面。分组、筛选、排序、导出、记录日志、配置、复制/粘贴、应用/取消，一切皆可更改，随处可改，并可对所有人生效。就像在 Excel 中一样，甚至能做得更多。</span></span>
+                <a href="/zh/features#extend_the_system">了解更多</a>
+            </h2>
+        </li>
+        <li>
+            <h2 class="inner">
+                <strong>扩大系统规模</strong>
+                <span><span class="developer">一键实现任意字符串的国际化。</span><span class="business">各个层面均有灵活的安全策略。</span><span class="administrator">一键安装客户端，即可用于所有应用逻辑。</span><span class="business">内置传输数据加密。企业就绪。</span></span>
+                <a href="/zh/features#scale_the_system">了解更多</a>
+            </h2>
+        </li>
+    </ul>
+
+    <h2>了解有关 lsFusion 的<em class="sp">更多</em>信息</h2>
+    <ul class="home-links4">
+        <li>
+            <a href="/zh/features" class="inner">
+                <strong>功能</strong>
+                <span>了解究竟是什么让 lsFusion 成为如此强大的开发平台。</span>
+            </a>
+        </li>
+        <li>
+            <a href="/zh/compare" class="inner">
+                <strong>对比</strong>
+                <span>了解其中哪些功能是其他平台无法提供的。</span>
+            </a>
+        </li>
+    </ul>
+    <p>想要低代码的效率，又不想隐藏应用逻辑？了解 lsFusion 作为<a href="/zh/di-daima-pingtai">代码优先的低代码平台</a>是如何工作的。正在规划定制 ERP？请探索 <a href="/zh/erp-kaifa-pingtai">ERP 应用开发平台</a>。</p>
+    <div id="home-footer">
+        <h3>解决方案</h3>
+        <ul>
+            <li>
+                <a href="https://mycompany.lsfusion.org/zh/" target="_blank" class="inner">
+                    <strong>MyCompany</strong>
+                    <span>面向小型企业的开源解决方案</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://lsfusion-erp.com" target="_blank" class="inner">
+                    <strong>lsFusion ERP</strong>
+                    <span>面向大型零售和批发企业的 ERP 解决方案</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://lsfusion-erp.com/modules.html#wms" class="inner" target="_blank">
+                    <strong>LSF WMS</strong>
+                    <span>仓库管理专用解决方案。</span>
+                </a>
+            </li>
+            <li>
+                <a href="/zh/solutions" class="inner" title="点击查看更多解决方案">
+                    <strong>更多解决方案</strong>
+                    <span>查看基于 lsFusion 的其他解决方案</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <div class="inner">
+        <nav>
+            <ul>
+                <li><h3>试用</h3></li>
+                <li><a href="/zh/try">在线</a></li>
+                <li><a href="https://docs.lsfusion.org/Development_auto/" target="_blank">本地</a></li>
+            </ul>
+            <ul>
+                <li><h3>学习</h3></li>
+                <li><a href="https://docs.lsfusion.org/Paradigm/" target="_blank">范式</a></li>
+                <li><a href="https://docs.lsfusion.org/Examples/" target="_blank">示例</a></li>
+                <li><a href="https://www.youtube.com/playlist?list=PL8FG-RmfUn1Oc30Vaw1Em3DeSzV5ElQ43" target="_blank">视频教程</a></li>
+            </ul>
+            <ul>
+                <li><h3>安装</h3></li>
+                <li><a href="https://docs.lsfusion.org/Execution_auto/" target="_blank">自动安装</a></li>
+                <li><a href="https://docs.lsfusion.org/Execution_manual/" target="_blank">手动安装</a></li>
+            </ul>
+            <ul>
+                <li><h3>平台</h3></li>
+                <li><a href="/zh/erp-kaifa-pingtai">ERP 平台</a></li>
+                <li><a href="/zh/di-daima-pingtai">低代码平台</a></li>
+                <li><a href="/zh/ai-jiuxu-pingtai">AI 就绪平台</a></li>
+                <li><a href="/zh/web-yingyong-kaifa-pingtai">Web 应用平台</a></li>
+            </ul>
+            <ul>
+                <li><h3>解决方案</h3></li>
+                <li><a href="https://mycompany.lsfusion.org/zh/" target="_blank">MyCompany</a></li>
+                <li><a href="https://lsfusion-erp.com/" target="_blank">lsFusion ERP</a></li>
+                <li><a href="https://lsfusion-erp.com/modules.html#wms" target="_blank">LSF WMS</a></li>
+                <li><a href="/zh/solutions">更多解决方案</a></li>
+            </ul>
+            <ul class="social">
+                <li><h3>社交媒体</h3></li>
+                <li class="git"><a href="https://github.com/lsfusion" target="_blank">Github</a></li>
+                <li class="blog"><a href="https://habr.com/en/company/lsfusion/blog/" target="_blank">博客</a></li>
+                <li class="ln"><a href="https://www.linkedin.com/company/lsfusion/" target="_blank">LinkedIn</a></li>
+            </ul>
+            <ul class="community">
+                <li><h3>社区</h3></li>
+                <li class="tel"><a href="https://t.me/lsfusion_official" target="_blank">Telegram</a></li>
+                <li class="git"><a href="https://github.com/lsfusion/platform/issues" target="_blank">Github Issues</a></li>
+                <li class="sl"><a href="https://join.slack.com/t/lsfusion/shared_invite/zt-2klihpl2q-h6ol~nDRPky~O1uHC14Dwg" target="_blank">Slack</a></li>
+                <li class="st"><a href="https://stackoverflow.com/questions/tagged/lsfusion" target="_blank">StackOverflow</a></li>
+                <li class="em"><a href="mailto:info@lsfusion.org">Email</a></li>
+            </ul>
+        </nav>
+        <div id="absfooter">
+            <p id="copyright">&copy; <script>document.write((new Date()).getFullYear())</script> lsFusion Foundation</p>
+            <ul><li><a href="mailto:info@lsfusion.org">报告错误</a></li></ul>
+        </div>
+    </div>
+</footer>
+
+<script
+        src="https://code.jquery.com/jquery-2.2.4.min.js"
+        integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
+        crossorigin="anonymous"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

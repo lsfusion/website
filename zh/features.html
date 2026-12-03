@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TRJTB9CH');</script>
+<!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>lsFusion 功能——声明式企业应用平台</title>
+    <meta name="description" content="探索 lsFusion 的功能：数据与界面共用一种语言、基于 SQL 的原生处理、反应式逻辑、集成、安全性、可扩展性以及开源许可。" />
+
+    <link rel="canonical" href="https://lsfusion.org/zh/features" />
+    <link rel="alternate" href="https://lsfusion.org/features" hreflang="en" />
+    <link rel="alternate" href="https://lsfusion.org/ru/features" hreflang="ru" />
+    <link rel="alternate" href="https://lsfusion.org/uk/features" hreflang="uk" />
+    <link rel="alternate" href="https://lsfusion.org/pl/features" hreflang="pl" />
+    <link rel="alternate" href="https://lsfusion.org/pt/features" hreflang="pt" />
+    <link rel="alternate" href="https://lsfusion.org/es/features" hreflang="es" />
+    <link rel="alternate" href="https://lsfusion.org/zh/features" hreflang="zh" />
+    <link rel="alternate" href="https://lsfusion.org/fr/features" hreflang="fr" />
+    <link rel="alternate" href="https://lsfusion.org/de/features" hreflang="de" />
+    <link rel="alternate" href="https://lsfusion.org/by/features" hreflang="be" />
+    <link rel="alternate" href="https://lsfusion.org/features" hreflang="x-default" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="lsFusion" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="uk_UA" />
+    <meta property="og:locale:alternate" content="pl_PL" />
+    <meta property="og:locale:alternate" content="pt_PT" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="be_BY" />
+    <meta property="og:title" content="lsFusion 功能——声明式企业应用平台" />
+    <meta property="og:description" content="数据与界面共用一种语言、基于 SQL 的原生处理、反应式逻辑、集成、安全性与可扩展性。" />
+    <meta property="og:url" content="https://lsfusion.org/zh/features" />
+    <meta property="og:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
+    <meta property="og:image:width" content="1731" />
+    <meta property="og:image:height" content="909" />
+    <meta property="og:image:alt" content="lsFusion——面向业务应用的开源平台" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="lsFusion 功能——声明式企业应用平台" />
+    <meta name="twitter:description" content="数据与界面共用一种语言、基于 SQL 的原生处理、反应式逻辑、集成、安全性与可扩展性。" />
+    <meta name="twitter:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
+    <meta name="twitter:image:alt" content="lsFusion——面向业务应用的开源平台" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+
+    <link href="/css/app.css" rel="stylesheet" type="text/css" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/imgs/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon/favicon_32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/imgs/favicon/favicon_16x16.png">
+    <link rel="icon" type="image/x-icon" href="/imgs/favicon/favicon.ico">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "lsFusion",
+          "item": "https://lsfusion.org/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "功能",
+          "item": "https://lsfusion.org/zh/features"
+        }
+      ]
+    }
+    </script>
+
+</head>
+ <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TRJTB9CH"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<nav>
+    <div class="inner">
+        <h2><a href="/zh/" title="前往首页">lsFusion</a></h2>
+        <a class="menu-link" href="#menu">菜单</a>
+        <ul class="nav">
+            <li><a href="/zh/features" class="active">功能</a></li>
+            <li><a href="/zh/compare">对比</a></li>
+            <li><a href="https://docs.lsfusion.org/Install/" target="_blank" title="点击在新窗口中打开">安装</a></li>
+            <li><a href="https://docs.lsfusion.org" target="_blank" title="点击在新窗口中打开">学习</a></li>
+            <li><a href="/zh/support">支持</a></li>
+            <li><a href="/zh/solutions">解决方案</a></li>
+            <li id="languages">
+                <div class="language">
+                    <strong>中文</strong>
+                    <ul>
+                        <li><a href="/features">En</a></li>
+                        <li><span class="current">中文</span></li>
+                        <li><a href="/es/features">Es</a></li>
+                        <li><a href="/fr/features">Fr</a></li>
+                        <li><a href="/pt/features">Pt</a></li>
+                        <li><a href="/ru/features">Ру</a></li>
+                        <li><a href="/de/features">De</a></li>
+                        <li><a href="/pl/features">Pl</a></li>
+                        <li><a href="/uk/features">Ук</a></li>
+                        <li><a href="/by/features">Бе</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<div class="inner">
+    <h1>
+        lsFusion 能为您带来<em>什么</em>？
+        <a href="/zh/compare#start">按功能对比</a>
+    </h1>
+    <ul class="features">
+        <li id="feature-single-language" class="develop_rapidly develop_simply">
+            <div class="inner">
+                <h2>统一的数据处理语言</h2>
+                <p>平台中不存在<a href="https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch">对象关系阻抗失配</a>，也就是开发者不得不在“快速”的 SQL 查询和用“便捷”的命令式语言编写的代码之间不断取舍的问题。这两种方式被高度抽象并融为一体，彼此之间几乎没有界限。开发者始终在同一种范式下处理数据，至于这些工作如何执行、在哪里执行，则完全由平台自身负责。</p>
+                <nav>
+                    <a href="/zh/compare?id=1">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-single-paradigm" class="develop_rapidly develop_simply extend_the_system">
+            <div class="inner">
+                <h2>统一的界面范式</h2>
+                <p>平台不把用户界面划分为交互式表单和报表。任何表单都可以同时包含输入数据和计算数据，并且既能以打印视图（类似传统报表）显示，也能以交互式（可编辑）视图显示。因此，用户不仅能看到做出决策所需的数据，还能通过同一个界面立即录入已做出的决策。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Form_views/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_GUI/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=2">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-server-to-client-access" class="develop_rapidly develop_simply">
+            <div class="inner">
+                <h2>服务器访问客户端</h2>
+                <p>平台不把业务逻辑划分为服务器端和客户端，因此开发者可以随时请求与用户进行模态交互。此时，平台会自动暂停当前操作，向用户发送请求，并在收到响应后立即恢复该操作。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Value_input/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Data_entry/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=3">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-no-orm-yes-sql" class="any_amount_of_data">
+            <div class="inner">
+                <h2>No ORM, Yes SQL</h2>
+                <p>当某个操作需要同时处理大量对象的数据时，平台会尽可能在数据库服务器上用单个查询完成处理（即一次处理所有对象）。同时，所有生成的查询都会根据数据库服务器的特性得到最大程度的优化。</p>
+                <nav>
+                    <a href="/zh/compare?id=4">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-data-change-events" class="develop_rapidly develop_simply any_complexity">
+            <div class="inner">
+                <h2>数据变更事件</h2>
+                <p>平台允许为任何数据（包括计算数据）的任何变更创建事件处理器。借助这一机制，可以显著提高所构建解决方案的模块化程度。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Events/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Events/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=5">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-dynamic-physical-model" class="any_amount_of_data">
+            <div class="inner">
+                <h2>动态物理模型</h2>
+                <p>平台允许随时将系统中任何现有指标物化，添加新表或删除现有表，或者更改已物化指标在这些表中的位置。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Execution/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Physical_model/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=6">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-constraints-on-any-data" class="develop_rapidly develop_simply trust_the_system">
+            <div class="inner">
+                <h2>任意数据的约束</h2>
+                <p>平台允许对任何数据（包括计算数据）的值创建约束。所有这些约束（与事件一样）都是全局的，因此缺乏经验的用户或开发者无法通过错误的事务破坏它们。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Constraints/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Constraints/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=7">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-absolute-reactivity" class="develop_rapidly develop_simply extend_the_system">
+            <div class="inner">
+                <h2>全面的反应式更新</h2>
+                <p>所有计算数据都会在其所使用的数据发生变化时自动更新。这条规则始终适用、处处适用，无论是显示交互式表单，还是仅仅在正在执行的操作中访问数据。</p>
+                <nav>
+                    <a href="/zh/compare?id=8">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-cross-platform-server" class="any_infrastructure">
+            <div class="inner">
+                <h2>跨平台服务器</h2>
+                <p>支持任何有 JVM 实现的操作系统，以及最流行的关系型数据库。</p>
+                <nav>
+                    <a href="/zh/compare?id=9">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-open-database-structure" class="communicate_with_the_system">
+            <div class="inner">
+                <h2>开放的数据库结构</h2>
+                <p>逻辑到数据库的映射完全透明，开发者可以完全掌控这一过程。没有自动生成的名称，也没有代理表。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Execution/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Physical_model/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=10">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-cross-platform-client" class="any_infrastructure">
+            <div class="inner">
+                <h2>跨平台客户端</h2>
+                <p>平台同时支持桌面客户端和 Web 客户端。与服务器一样，桌面客户端可以运行在任何有 JVM 实现的操作系统上。此外，由于组件采用相对（而非绝对）定位，它们在 Web 客户端中借助 CSS 原生渲染（无需 JavaScript），从而显著提升 Web 客户端界面的响应速度。另外，桌面客户端和 Web 客户端都不包含任何应用逻辑，这大大简化了它们的部署（即同一个客户端可用于任何逻辑）。</p>
+                <nav>
+                    <a href="/zh/compare?id=11">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-declarative-handling-of-external-formats" class="develop_rapidly develop_simply communicate_with_the_system">
+            <div class="inner">
+                <h2>声明式处理外部格式</h2>
+                <p>任何表单不仅可以交互式地展示给用户或打印出来，还可以导出为最流行的数据格式（JSON、XML、CSV、XLS、DBF 等）。这一过程是对称的——也可以将上述任一格式的文件中的数据导入回表单。两个过程都是完全声明式的，并且使用与界面相同的概念，这大大简化了与外部系统的交互。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Structured_view/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Working_with_external_formats/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=12">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-efficient-client-server-communication" class="any_number_of_users scale_the_system">
+            <div class="inner">
+                <h2>高效的客户端与服务器通信</h2>
+                <p>客户端与服务器在物理层面的通信会尽量减少同步往返调用（即用户的每次操作只产生一对请求/响应，而且通常是异步的）。桌面客户端还会压缩所有传输的数据，并在必要时进行加密。在客户端与服务器通信时（桌面客户端通过 TCP/IP，Web 客户端通过 HTTP），平台提供送达保证——它会重新发送丢失的请求，并确保这些请求按正确顺序处理。凭借这些特性，平台即使在低带宽、不稳定或高延迟的通信信道上也能高效运行。</p>
+                <nav>
+                    <a href="/zh/compare?id=13">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-transparent-integration" class="communicate_with_the_system">
+            <div class="inner">
+                <h2>透明集成</h2>
+                <p>平台支持通过最常用的通用应用层协议（HTTP）访问系统，访问接口不仅支持执行某个操作（自动解析参数），还支持执行 lsFusion 代码（就像访问 SQL 服务器那样）。此外，平台在语言层面支持访问 SQL 服务器、其他 lsFusion 系统，以及通过 HTTP 访问任何外部系统等。而且，由于服务器本身以 Spring bean 的形式实现，您可以使用标准的 Spring IoC 容器管理其生命周期。凭借这些特性，lsFusion 不仅可以用作功能完备的开发平台，还可以用作数据库，甚至用作 Java 库。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Integration/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Integration/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=14">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-ci-in-acid-right-out-of-the-box" class="any_number_of_users trust_the_system">
+            <div class="inner">
+                <h2><em>ACID</em> 中的 C 与 I，开箱即用</h2>
+                <p>平台能够将应用服务器的状态安全地回滚到任一事务开始时的状态。这样就可以使用现代 SQL 服务器原生的完整性保障工具，不仅能在为高并发环境开发系统时显著减少工作量、降低人为出错的概率，还能大大提高此类系统的可扩展性（前提是使用多版本数据库管理系统）。</p>
+                <nav>
+                    <a href="/zh/compare?id=15">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-seamless-linking-of-java-libraries-sql-functions" class="communicate_with_the_system">
+            <div class="inner">
+                <h2>透明接入 Java 库 / SQL 函数</h2>
+                <p>应用服务器运行在 Java 虚拟机（JVM）上，因此可以接入现有的众多 Java 库中的任何一个。只需用 Java 编写自己的操作，在平台中注册，然后就能像使用其他任何用平台语言编写的操作一样使用它。同样，您也可以透明地使用所用数据库服务器的自定义 SQL 函数。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Access_to_an_internal_system_INTERNAL_FORMULA/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Access_to_internal_systems/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=16">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-everything-as-code" class="develop_rapidly any_complexity manage_the_system">
+            <div class="inner">
+                <h2>一切皆代码</h2>
+                <p>从事件到表单设计，系统的所有元素都用 lsFusion 语言编写，并保存在纯文本文件中（不存在任何结构未知的共享存储库）。因此，在处理项目时可以使用流行的版本控制系统（Git、Subversion）和项目构建工具（Maven、Gradle、IDE 内置的构建工具）。此外，这种方式还简化了所开发系统的维护和部署，因为它让您一方面可以用普通的文本编辑器查看逻辑，并在必要时快速修改；另一方面可以通过文件及文件中的行号，轻松定位系统中的任何元素。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Language/" target="_blank">文档</a>
+                    <a href="/zh/compare?id=17">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-easy-to-use-language" class="develop_rapidly">
+            <div class="inner">
+                <h2>低代码语言</h2>
+                <p>平台允许将元素名称归入命名空间，并在查找元素时优先考虑同一命名空间中的名称。在大多数情况下，只需指定所查找元素的“短”名称，代码因此更简洁、更易读。此外，还可以在代码中为每个参数指定类，查找元素时也会考虑这个类（即支持显式类型声明）。这不仅让代码更短、更简单，还能带来早期错误检测、智能自动补全以及许多其他实用功能。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Element_identification/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Searching_for_elements/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=18">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-easy-to-use-ide" class="develop_rapidly">
+            <div class="inner">
+                <h2>强大的 IDE</h2>
+                <p>基于 IntelliJ IDEA 的 IDE，提供开发者所需的一切：引用搜索、代码/错误高亮、智能自动补全、快速跳转到声明、类结构、元素重命名、引用树、数据变更断点、调试器以及许多其他功能。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/IDE/" target="_blank">文档</a>
+                    <a href="/zh/compare?id=19">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-metaprogramming" class="develop_rapidly any_complexity">
+            <div class="inner">
+                <h2>元编程</h2>
+                <p>想创建自己的高层运算符，或者只是不知道如何将逻辑通用化，却又想复用它？平台全面支持自动代码生成，服务器端和 IDE 端均可。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Metaprogramming/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Metaprogramming/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=20">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-three-tier-architecture" class="any_number_of_users">
+            <div class="inner">
+                <h2>三层架构</h2>
+                <p>平台在应用服务器上执行系统逻辑中的命令式部分（即与数据修改相关的一切），在数据库服务器上执行声明式部分（即与数据计算相关的一切）。这种分离简化了所开发系统的扩展；而且由于这些服务器上的负载性质不同，还增强了系统的容错能力（例如，在应用服务器上使用 swap 比在数据库服务器上危险得多）。</p>
+                <nav>
+                    <a href="/zh/compare?id=21">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-clustering" class="any_number_of_users">
+            <div class="inner">
+                <h2>集群</h2>
+                <p>由于应用服务器之间没有任何共享数据，您可以根据需要轻松增加应用服务器。此外，平台还能在数据库服务器之间异步传输用户数据，从而在它们之间动态分配负载。例如，如果要向数据库写入数据（因而需要 ACID），就在主服务器上处理，其他情况则在负载最低的从服务器上处理。</p>
+                <nav>
+                    <a href="/zh/compare?id=22">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-extensions" class="any_complexity">
+            <div class="inner">
+                <h2>扩展</h2>
+                <p>借助扩展技术，开发者可以在一个模块中扩展另一个模块的功能（例如修改在另一个模块中创建的表单或类）。这一机制让您构建的解决方案模块化程度大大提高。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Extensions/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Extensions/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=23">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-asynchrony" class="any_amount_of_data extend_the_system">
+            <div class="inner">
+                <h2>异步</h2>
+                <p>平台会尽可能异步地执行所有操作（即不等操作完成就把控制权交还给用户）。例如，大多数输入操作和本地事件处理都属于此类操作。</p>
+                <nav>
+                    <a href="/zh/compare?id=24">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-polymorphism-and-aggregations" class="any_complexity">
+            <div class="inner">
+                <h2>多态与聚合</h2>
+                <p>平台支持继承（包括多重继承）和多态（同样包括多重多态）。如果出于某种原因继承还不够用，平台还提供了聚合机制，它与继承相结合，几乎可以实现任何多态逻辑。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Classes/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Inheritance_and_aggregation/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=25">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-wysiwyg" class="extend_the_system">
+            <div class="inner">
+                <h2>所见即所得</h2>
+                <p>平台开箱即提供大量所见即所得功能。例如，用户可以编辑看到的任何数据，并能一次性对所有可见对象进行编辑（批量编辑），可以复制粘贴（例如从 Excel 粘贴），可以合并/撤销/保存所做的更改，还能完成许多在 Excel 中习惯做的其他事情。</p>
+                <nav>
+                    <a href="/zh/compare?id=26">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-internationalization" class="scale_the_system">
+            <div class="inner">
+                <h2>国际化</h2>
+                <p>在任何字符串字面量（例如元素标题或字符串常量）中，平台都允许使用（写在括号中的）标识符，并可为这些标识符设置不同语言的文本。这样，当访问该字面量时，平台会根据触发此次访问的用户的语言设置，自动对其进行本地化。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Internationalization/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Internationalization/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=27">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-retroactive-changes" class="any_amount_of_data extend_the_system">
+            <div class="inner">
+                <h2>追溯修改</h2>
+                <p>平台允许用户修改任何先前录入的数据（例如修正录入错误），并且只更新真正需要更新的数据，无需成千上万次相关的冲销操作、漫长的重新过账，也无需对数据库加全局锁。此外，平台允许同时编辑同一份数据（例如同一张单据），在数据量很大或需要快速录入时，这一点可能至关重要。</p>
+                <nav>
+                    <a href="/zh/compare?id=28">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-advances-tools-for-administrators" class="any_amount_of_data manage_the_system">
+            <div class="inner">
+                <h2>完善的管理工具</h2>
+                <p>平台提供一整套管理工具：解释器——执行 lsFusion 代码；进程监视器——获取当前进程的信息（例如调用开始时间、调用栈、用户等）；调度器——按指定时间或周期执行操作；性能分析器——测量为所有用户或指定用户执行的所有操作的性能（构建调用图、统计应用服务器和数据库服务器各自的耗时等）；聊天工具——用于系统内的通知以及与用户的沟通；还有大量日志——连接日志、错误日志等。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Management/" target="_blank">文档</a>
+                    <a href="/zh/compare?id=29">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-advanced-interactive-uis" class="extend_the_system">
+            <div class="inner">
+                <h2>先进的交互式界面</h2>
+                <p>与用户交互时，平台不仅能以单个对象和列表的形式显示任何数据，还能以树的形式显示，包括扁平（“嵌套”）树和递归树（例如分类目录）。此外，如果信息过多，平台还允许将表单的各个区块归入文件夹（标签页）和带名称的可折叠容器。在这种情况下，用户看不到的数据不会被读取或计算（例如，所有列表默认都是动态的，即最初只读取有限数量的对象，其余对象会随着表格中当前对象的变化而读取）。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Interactive_view/" target="_blank">文档</a>
+                    <a href="https://docs.lsfusion.org/How-to_Interactive_forms/" target="_blank">实践指南</a>
+                    <a href="/zh/compare?id=30">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-security-policy" class="scale_the_system">
+            <div class="inner">
+                <h2>安全策略</h2>
+                <p>灵活的安全策略允许在表单级别以及具体操作/指标级别定义数据访问限制。此时，用户不仅看不到这些数据，甚至不会知道它们的存在。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Security_policy/" target="_blank">文档</a>
+                    <a href="/zh/compare?id=31">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-open-source-code" class="communicate_with_the_system">
+            <div class="inner">
+                <h2>开放源代码</h2>
+                <p>平台和 IDE 的开源代码让开发者能够从内部研究平台的行为，创建拉取请求或自定义构建，还能将所开发的解决方案授权用于安全要求严格的环境。</p>
+                <nav>
+                    <a href="https://github.com/lsFusion" target="_blank">GitHub</a>
+                    <a href="/zh/di-daima-pingtai">代码优先低代码</a>
+                    <a href="/zh/compare?id=32">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-deep-user-customization" class="extend_the_system">
+            <div class="inner">
+                <h2>用户可深度定制</h2>
+                <p>用户可以自定义任何表单，例如添加自定义筛选和排序规则，添加/删除列或调整列的顺序。此外，用户还可以在任何表单上进行基本分析——对看到的数据分组，计算合计/最大值和其他聚合值。除了界面设置之外，用户还可以添加日志记录、必填控制、任何数据（包括计算数据）变更的通知等。</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/User_interface/" target="_blank">文档</a>
+                    <a href="/zh/compare?id=33">对比</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-free-license" class="own_the_system">
+            <div class="inner">
+                <h2>自由许可证</h2>
+                <p>平台采用 LGPL v3 许可证，允许您按自己的意愿自由地使用、分发和修改平台。</p>
+                <nav>
+                    <a href="https://opensource.org/licenses/lgpl-3.0.html" target="_blank">许可证文本</a>
+                    <a href="/zh/compare?id=34">对比</a>
+                </nav>
+            </div>
+        </li>
+    </ul>
+
+    <nav id="features-nav" style="display: none;">
+        <strong>任意复杂度</strong>
+        <span class="close" title="点击重置筛选">关闭</span>
+        <a href="/zh/" onclick="window.history.back(); return false;" class="back" title="点击返回">返回</a><br /><br />
+
+        <span class="prev disabled" title="查看上一项功能">&lt;</span>
+        <em><span>1</span>/4</em>
+        <span class="next" title="查看下一项功能">&gt;</span>
+    </nav>
+
+</div>
+
+<footer>
+    <div class="inner">
+        <nav>
+            <ul>
+                <li><h3>试用</h3></li>
+                <li><a href="/zh/try">在线</a></li>
+                <li><a href="https://docs.lsfusion.org/Development_auto/" target="_blank">本地</a></li>
+            </ul>
+            <ul>
+                <li><h3>学习</h3></li>
+                <li><a href="https://docs.lsfusion.org/Paradigm/" target="_blank">范式</a></li>
+                <li><a href="https://docs.lsfusion.org/Examples/" target="_blank">示例</a></li>
+                <li><a href="https://www.youtube.com/playlist?list=PL8FG-RmfUn1Oc30Vaw1Em3DeSzV5ElQ43" target="_blank">视频教程</a></li>
+            </ul>
+            <ul>
+                <li><h3>安装</h3></li>
+                <li><a href="https://docs.lsfusion.org/Execution_auto/" target="_blank">自动安装</a></li>
+                <li><a href="https://docs.lsfusion.org/Execution_manual/" target="_blank">手动安装</a></li>
+            </ul>
+            <ul>
+                <li><h3>平台</h3></li>
+                <li><a href="/zh/erp-kaifa-pingtai">ERP 平台</a></li>
+                <li><a href="/zh/di-daima-pingtai">低代码平台</a></li>
+                <li><a href="/zh/ai-jiuxu-pingtai">AI 就绪平台</a></li>
+                <li><a href="/zh/web-yingyong-kaifa-pingtai">Web 应用平台</a></li>
+            </ul>
+            <ul>
+                <li><h3>解决方案</h3></li>
+                <li><a href="https://mycompany.lsfusion.org/zh/" target="_blank">MyCompany</a></li>
+                <li><a href="https://lsfusion-erp.com/" target="_blank">lsFusion ERP</a></li>
+                <li><a href="https://lsfusion-erp.com/modules.html#wms" target="_blank">LSF WMS</a></li>
+                <li><a href="/zh/solutions">更多解决方案</a></li>
+            </ul>
+            <ul class="social">
+                <li><h3>社交媒体</h3></li>
+                <li class="git"><a href="https://github.com/lsfusion" target="_blank">Github</a></li>
+                <li class="blog"><a href="https://habr.com/en/company/lsfusion/blog/" target="_blank">博客</a></li>
+                <li class="ln"><a href="https://www.linkedin.com/company/lsfusion/" target="_blank">LinkedIn</a></li>
+            </ul>
+            <ul class="community">
+                <li><h3>社区</h3></li>
+                <li class="tel"><a href="https://t.me/lsfusion_official" target="_blank">Telegram</a></li>
+                <li class="git"><a href="https://github.com/lsfusion/platform/issues" target="_blank">Github Issues</a></li>
+                <li class="sl"><a href="https://join.slack.com/t/lsfusion/shared_invite/zt-2klihpl2q-h6ol~nDRPky~O1uHC14Dwg" target="_blank">Slack</a></li>
+                <li class="st"><a href="https://stackoverflow.com/questions/tagged/lsfusion" target="_blank">StackOverflow</a></li>
+                <li class="em"><a href="mailto:info@lsfusion.org">Email</a></li>
+            </ul>
+        </nav>
+        <div id="absfooter">
+            <p id="copyright">&copy; <script>document.write((new Date()).getFullYear())</script> lsFusion Foundation</p>
+            <ul><li><a href="mailto:info@lsfusion.org">报告错误</a></li></ul>
+        </div>
+    </div>
+</footer>
+
+<script
+        src="https://code.jquery.com/jquery-2.2.4.min.js"
+        integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
+        crossorigin="anonymous"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
