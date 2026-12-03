@@ -572,9 +572,3 @@ body > footer{
   bottom: 0;
   background: rgba(0, 0, 0, 0.75);
 }
-
-// Chinese may break between any two characters, so the comparison's narrow first column split its row labels
-// mid-word; keep each label whole there
-html[lang|="zh"] #compare tr > :first-child {
-  word-break: keep-all;
-}

@@ -418,3 +418,12 @@ div.mobile-header{
     }
   }
 }
+
+// Chinese may break between any two characters, so the comparison's narrow first column split its row labels
+// mid-word: keep each label whole there, but let the tooltips beside them wrap as usual
+html[lang|="zh"] #compare tr > :first-child {
+  word-break: keep-all;
+  .info {
+    word-break: normal;
+  }
+}
