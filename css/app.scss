@@ -400,6 +400,9 @@ body > footer{
     ul {
       list-style: none;
       float: left;
+      // a gutter, so that a long link (translations) never runs into the next column
+      padding-right: 12px;
+      box-sizing: border-box;
       // seven columns: one row on a wide screen, rows of four or three below it
       @media (min-width: $siteWidth) {
         width: 14.2857%;
