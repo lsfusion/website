@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TRJTB9CH');</script>
+<!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Funcionalidades do lsFusion — plataforma declarativa de apps empresariais</title>
+    <meta name="description" content="Conheça o lsFusion: uma linguagem para dados e interface, processamento nativo em SQL, lógica reativa, integrações, segurança, escalabilidade e licença open source." />
+
+    <link rel="canonical" href="https://lsfusion.org/pt/features" />
+    <link rel="alternate" href="https://lsfusion.org/features" hreflang="en" />
+    <link rel="alternate" href="https://lsfusion.org/ru/features" hreflang="ru" />
+    <link rel="alternate" href="https://lsfusion.org/uk/features" hreflang="uk" />
+    <link rel="alternate" href="https://lsfusion.org/pl/features" hreflang="pl" />
+    <link rel="alternate" href="https://lsfusion.org/pt/features" hreflang="pt" />
+    <link rel="alternate" href="https://lsfusion.org/es/features" hreflang="es" />
+    <link rel="alternate" href="https://lsfusion.org/zh/features" hreflang="zh" />
+    <link rel="alternate" href="https://lsfusion.org/fr/features" hreflang="fr" />
+    <link rel="alternate" href="https://lsfusion.org/de/features" hreflang="de" />
+    <link rel="alternate" href="https://lsfusion.org/by/features" hreflang="be" />
+    <link rel="alternate" href="https://lsfusion.org/features" hreflang="x-default" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="lsFusion" />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="uk_UA" />
+    <meta property="og:locale:alternate" content="pl_PL" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="be_BY" />
+    <meta property="og:title" content="Funcionalidades do lsFusion — plataforma declarativa de apps empresariais" />
+    <meta property="og:description" content="Uma linguagem para dados e interface, processamento nativo em SQL, lógica reativa, integrações, segurança e escalabilidade." />
+    <meta property="og:url" content="https://lsfusion.org/pt/features" />
+    <meta property="og:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
+    <meta property="og:image:width" content="1731" />
+    <meta property="og:image:height" content="909" />
+    <meta property="og:image:alt" content="lsFusion — plataforma open source para aplicações empresariais" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Funcionalidades do lsFusion — plataforma declarativa de apps empresariais" />
+    <meta name="twitter:description" content="Uma linguagem para dados e interface, processamento nativo em SQL, lógica reativa, integrações, segurança e escalabilidade." />
+    <meta name="twitter:image" content="https://lsfusion.org/imgs/og/lsfusion-social.png" />
+    <meta name="twitter:image:alt" content="lsFusion — plataforma open source para aplicações empresariais" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+
+    <link href="/css/app.css" rel="stylesheet" type="text/css" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/imgs/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon/favicon_32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/imgs/favicon/favicon_16x16.png">
+    <link rel="icon" type="image/x-icon" href="/imgs/favicon/favicon.ico">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "lsFusion",
+          "item": "https://lsfusion.org/pt/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Funcionalidades",
+          "item": "https://lsfusion.org/pt/features"
+        }
+      ]
+    }
+    </script>
+
+</head>
+ <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TRJTB9CH"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<nav>
+    <div class="inner">
+        <h2><a href="/pt/" title="Ir para a página inicial">lsFusion</a></h2>
+        <a class="menu-link" href="#menu">Menu</a>
+        <ul class="nav">
+            <li><a href="/pt/features" class="active">Funcionalidades</a></li>
+            <li><a href="/pt/compare">Comparar</a></li>
+            <li><a href="https://docs.lsfusion.org/Install/" target="_blank" title="Clique para abrir num novo separador">Instalar</a></li>
+            <li><a href="https://docs.lsfusion.org" target="_blank" title="Clique para abrir num novo separador">Aprender</a></li>
+            <li><a href="/pt/support">Suporte</a></li>
+            <li><a href="/pt/solutions">Soluções</a></li>
+            <li id="languages">
+                <div class="language">
+                    <strong>Pt</strong>
+                    <ul>
+                        <li><a href="/features">En</a></li>
+                        <li><a href="/zh/features">中文</a></li>
+                        <li><a href="/es/features">Es</a></li>
+                        <li><a href="/fr/features">Fr</a></li>
+                        <li><span class="current">Pt</span></li>
+                        <li><a href="/ru/features">Ру</a></li>
+                        <li><a href="/de/features">De</a></li>
+                        <li><a href="/pl/features">Pl</a></li>
+                        <li><a href="/uk/features">Ук</a></li>
+                        <li><a href="/by/features">Бе</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<div class="inner">
+    <h1>
+        <em>O que</em> ganha com o lsFusion?
+        <a href="/pt/compare#start">Comparar por funcionalidades</a>
+    </h1>
+    <ul class="features">
+        <li id="feature-single-language" class="develop_rapidly develop_simply">
+            <div class="inner">
+                <h2>Uma só linguagem para os dados</h2>
+                <p>Na plataforma não existe <a href="https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch">incompatibilidade de impedância objeto-relacional</a> — a situação em que o programador tem de escolher constantemente entre consultas SQL «rápidas» e código numa linguagem imperativa «conveniente». As duas abordagens estão de tal forma abstraídas e combinadas que a fronteira entre elas praticamente não existe. O programador trabalha sempre com os dados no mesmo paradigma, e é a própria plataforma que se encarrega inteiramente de como e onde todo este trabalho é feito.</p>
+                <nav>
+                    <a href="/pt/compare?id=1">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-single-paradigm" class="develop_rapidly develop_simply extend_the_system">
+            <div class="inner">
+                <h2>Um só paradigma para a interface</h2>
+                <p>A plataforma não divide a interface do utilizador em formulários interativos e relatórios. Qualquer formulário pode conter tanto dados introduzidos como dados calculados e pode ser apresentado numa vista de impressão (como um relatório clássico) ou numa vista interativa (editável). Assim, os utilizadores podem não só ver os dados de que precisam para tomar uma decisão, como também introduzir de imediato, na mesma interface, a decisão que tomaram.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Form_views/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_GUI/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=2">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-server-to-client-access" class="develop_rapidly develop_simply">
+            <div class="inner">
+                <h2>Acesso do servidor ao cliente</h2>
+                <p>A plataforma não divide a lógica de negócio entre o lado do servidor e o lado do cliente, o que permite aos programadores pedir uma interação modal com o utilizador a qualquer momento. Nesse caso, a plataforma suspende automaticamente a ação em curso, envia um pedido ao utilizador e retoma a ação assim que recebe a resposta.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Value_input/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Data_entry/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=3">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-no-orm-yes-sql" class="any_amount_of_data">
+            <div class="inner">
+                <h2>No ORM, Yes SQL</h2>
+                <p>Quando uma ação envolve o processamento de dados de muitos objetos ao mesmo tempo, a plataforma tenta, sempre que possível, executar esse processamento no servidor de base de dados com uma única consulta (ou seja, para todos os objetos de uma vez). Todas as consultas geradas são otimizadas ao máximo, de acordo com as características do servidor de base de dados.</p>
+                <nav>
+                    <a href="/pt/compare?id=4">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-data-change-events" class="develop_rapidly develop_simply any_complexity">
+            <div class="inner">
+                <h2>Eventos de alteração de dados</h2>
+                <p>A plataforma permite criar processadores de eventos para quaisquer alterações de quaisquer dados (mesmo dos calculados). Este mecanismo permite aumentar significativamente a modularidade das soluções criadas.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Events/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Events/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=5">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-dynamic-physical-model" class="any_amount_of_data">
+            <div class="inner">
+                <h2>Modelo físico dinâmico</h2>
+                <p>A plataforma permite, a qualquer momento, materializar quaisquer indicadores existentes no sistema, adicionar novas tabelas ou eliminar as existentes, ou alterar a localização dos indicadores materializados nessas tabelas.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Execution/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Physical_model/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=6">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-constraints-on-any-data" class="develop_rapidly develop_simply trust_the_system">
+            <div class="inner">
+                <h2>Restrições sobre quaisquer dados</h2>
+                <p>A plataforma permite criar restrições sobre os valores de quaisquer dados (mesmo dos calculados). Todas estas restrições (tal como os eventos) são globais, pelo que um utilizador ou programador inexperiente não as consegue violar com uma transação incorreta.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Constraints/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Constraints/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=7">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-absolute-reactivity" class="develop_rapidly develop_simply extend_the_system">
+            <div class="inner">
+                <h2>Reatividade absoluta</h2>
+                <p>Todos os dados calculados são atualizados automaticamente assim que mudam os dados que utilizam. Esta regra aplica-se sempre e em todo o lado, quer esteja a apresentar formulários interativos, quer esteja simplesmente a aceder a dados dentro da ação em execução.</p>
+                <nav>
+                    <a href="/pt/compare?id=8">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-cross-platform-server" class="any_infrastructure">
+            <div class="inner">
+                <h2>Servidor multiplataforma</h2>
+                <p>Suporta qualquer SO para o qual exista uma implementação da JVM, bem como as bases de dados relacionais mais populares.</p>
+                <nav>
+                    <a href="/pt/compare?id=9">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-open-database-structure" class="communicate_with_the_system">
+            <div class="inner">
+                <h2>Estrutura de base de dados aberta</h2>
+                <p>O mapeamento da lógica para a base de dados é absolutamente transparente, e o programador pode controlar este processo por completo. Sem nomes gerados nem tabelas substitutas.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Execution/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Physical_model/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=10">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-cross-platform-client" class="any_infrastructure">
+            <div class="inner">
+                <h2>Cliente multiplataforma</h2>
+                <p>A plataforma suporta clientes desktop e web. Para o cliente desktop, tal como para o servidor, a plataforma suporta qualquer SO para o qual existam implementações da JVM. Além disso, como os componentes usam posicionamento relativo (e não absoluto), são renderizados no cliente web de forma nativa com CSS (sem JavaScript), o que melhora significativamente a capacidade de resposta da interface no cliente web. Acresce que nem o cliente desktop nem o cliente web contêm qualquer lógica aplicacional, o que simplifica muito a sua instalação (ou seja, pode usar o mesmo cliente para qualquer lógica).</p>
+                <nav>
+                    <a href="/pt/compare?id=11">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-declarative-handling-of-external-formats" class="develop_rapidly develop_simply communicate_with_the_system">
+            <div class="inner">
+                <h2>Tratamento declarativo de formatos externos</h2>
+                <p>Qualquer formulário pode não só ser mostrado ao utilizador de forma interativa ou impresso, como também exportado nos formatos de dados mais populares (JSON, XML, CSV, XLS, DBF, etc.). Esta operação é simétrica: também pode importar dados de um ficheiro em qualquer um destes formatos de volta para o formulário. Ambos os processos são absolutamente declarativos e usam os mesmos conceitos que a interface, o que simplifica muito a interação com sistemas externos.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Structured_view/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Working_with_external_formats/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=12">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-efficient-client-server-communication" class="any_number_of_users scale_the_system">
+            <div class="inner">
+                <h2>Comunicação cliente-servidor eficiente</h2>
+                <p>Ao nível físico, a comunicação cliente-servidor minimiza as chamadas síncronas de ida e volta (ou seja, cada ação do utilizador gera um único par pedido/resposta, normalmente assíncrono). O cliente desktop também comprime todos os dados transferidos e encripta-os (quando necessário). Na comunicação cliente-servidor (via TCP/IP no cliente desktop ou HTTP no cliente web), a plataforma garante a entrega: reenvia os pedidos perdidos e assegura que são processados pela ordem correta. Tudo isto ajuda a plataforma a funcionar de forma eficiente mesmo em canais de comunicação com pouca largura de banda, instáveis ou com latência elevada.</p>
+                <nav>
+                    <a href="/pt/compare?id=13">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-transparent-integration" class="communicate_with_the_system">
+            <div class="inner">
+                <h2>Integração transparente</h2>
+                <p>A plataforma permite aceder ao sistema através do protocolo de aplicação de uso geral mais comum (HTTP), e a interface de acesso inclui não só a execução de uma ação (com análise automática dos argumentos), mas também a execução de código lsFusion (como no acesso a servidores SQL). Além disso, a plataforma suporta, ao nível da linguagem, o acesso a servidores SQL, a outros sistemas lsFusion, a quaisquer sistemas externos via HTTP, etc. E, como o próprio servidor é implementado como um Spring bean, pode gerir o seu ciclo de vida com um contentor Spring IoC standard. Tudo isto permite usar o lsFusion não só como uma plataforma de desenvolvimento completa, mas também como uma base de dados ou até como uma biblioteca Java.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Integration/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Integration/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=14">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-ci-in-acid-right-out-of-the-box" class="any_number_of_users trust_the_system">
+            <div class="inner">
+                <h2>CI do <em>ACID</em> logo à partida</h2>
+                <p>A plataforma consegue reverter com segurança o estado do servidor de aplicações para o estado em que estava no início de qualquer transação. Isto permite usar as ferramentas nativas de integridade dos servidores SQL modernos, o que não só reduz significativamente o esforço e o risco de erro humano no desenvolvimento de um sistema para um ambiente de elevada concorrência, como também torna esse sistema muito mais escalável (desde que se usem SGBD com versionamento).</p>
+                <nav>
+                    <a href="/pt/compare?id=15">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-seamless-linking-of-java-libraries-sql-functions" class="communicate_with_the_system">
+            <div class="inner">
+                <h2>Ligação transparente de bibliotecas Java / funções SQL</h2>
+                <p>O servidor de aplicações corre numa máquina virtual Java (JVM), o que permite ligar-lhe qualquer uma das inúmeras bibliotecas Java existentes. Basta criar a sua ação em Java, registá-la na plataforma e usá-la como qualquer outra ação escrita na linguagem da plataforma. Da mesma forma, pode usar de forma transparente funções SQL personalizadas do servidor de base de dados que utiliza.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Access_to_an_internal_system_INTERNAL_FORMULA/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Access_to_internal_systems/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=16">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-everything-as-code" class="develop_rapidly any_complexity manage_the_system">
+            <div class="inner">
+                <h2>Tudo como código</h2>
+                <p>Todos os elementos do sistema, dos eventos ao design dos formulários, são escritos na linguagem lsFusion e guardados em ficheiros de texto simples (sem quaisquer repositórios partilhados de estrutura desconhecida). Isto permite usar, no trabalho com os projetos, sistemas de controlo de versões populares (Git, Subversion) e ferramentas de compilação de projetos (Maven, Gradle, as integradas nos IDE). Além disso, esta abordagem simplifica a manutenção e a implementação do sistema que desenvolve, porque permite, em primeiro lugar, usar um simples editor de texto para ver e, se necessário, alterar rapidamente a lógica e, em segundo lugar, identificar facilmente qualquer elemento do sistema pelo seu ficheiro e pelo número da linha nesse ficheiro.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Language/" target="_blank">Documentação</a>
+                    <a href="/pt/compare?id=17">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-easy-to-use-language" class="develop_rapidly">
+            <div class="inner">
+                <h2>Linguagem low-code</h2>
+                <p>A plataforma permite agrupar os nomes dos elementos em espaços de nomes e dar prioridade aos nomes do mesmo espaço de nomes na procura de elementos. Na maioria dos casos, basta indicar o nome «curto» do elemento que procura, o que torna o código mais conciso e legível. Além disso, pode indicar uma classe para cada parâmetro no código, e essa classe também é tida em conta na procura de elementos (ou seja, a tipagem explícita é suportada). Isto não só torna o código mais curto e simples, como também lhe dá deteção precoce de erros, conclusão de código inteligente e muitas outras funcionalidades úteis.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Element_identification/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Searching_for_elements/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=18">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-easy-to-use-ide" class="develop_rapidly">
+            <div class="inner">
+                <h2>IDE poderoso</h2>
+                <p>IDE baseado no IntelliJ IDEA com tudo aquilo de que os programadores podem precisar: procura de utilizações, realce de código/erros, conclusão de código inteligente, navegação rápida até às declarações, estrutura das classes, renomeação de elementos, árvore de utilizações, pontos de interrupção na alteração de dados, depurador e muitas outras funcionalidades.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/IDE/" target="_blank">Documentação</a>
+                    <a href="/pt/compare?id=19">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-metaprogramming" class="develop_rapidly any_complexity">
+            <div class="inner">
+                <h2>Metaprogramação</h2>
+                <p>Quer criar o seu próprio operador de alto nível ou talvez simplesmente não saiba como generalizar a lógica, mas queira reutilizá-la? A plataforma oferece suporte completo à geração automática de código, tanto do lado do servidor como do lado do IDE.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Metaprogramming/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Metaprogramming/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=20">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-three-tier-architecture" class="any_number_of_users">
+            <div class="inner">
+                <h2>Arquitetura de três camadas</h2>
+                <p>A plataforma executa a parte imperativa da lógica do sistema (ou seja, tudo o que está relacionado com alterações de dados) nos servidores de aplicações e a parte declarativa (ou seja, tudo o que está relacionado com cálculos sobre os dados) nos servidores de base de dados. Esta separação torna mais simples escalar o sistema que desenvolve e reforça a sua tolerância a falhas, devido à natureza diferente da carga nestes servidores (por exemplo, usar swap num servidor de aplicações é muito mais perigoso do que num servidor de base de dados).</p>
+                <nav>
+                    <a href="/pt/compare?id=21">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-clustering" class="any_number_of_users">
+            <div class="inner">
+                <h2>Clustering</h2>
+                <p>Como os servidores de aplicações não têm dados partilhados, pode adicionar facilmente tantos quantos precisar. Além disso, a plataforma consegue transferir dados de utilizadores entre servidores de base de dados de forma assíncrona, o que, por sua vez, permite distribuir dinamicamente a carga entre eles. Por exemplo, se os dados forem escritos na base de dados (e, portanto, for necessário ACID), o processamento é feito nos servidores primários e, nos restantes casos, nas réplicas com menor carga.</p>
+                <nav>
+                    <a href="/pt/compare?id=22">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-extensions" class="any_complexity">
+            <div class="inner">
+                <h2>Extensões</h2>
+                <p>A técnica de extensões permite aos programadores estender num módulo a funcionalidade de outro (por exemplo, alterar formulários ou classes criados noutro módulo). Este mecanismo torna as soluções que cria muito mais modulares.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Extensions/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Extensions/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=23">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-asynchrony" class="any_amount_of_data extend_the_system">
+            <div class="inner">
+                <h2>Assincronia</h2>
+                <p>A plataforma tenta executar todas as operações de forma assíncrona sempre que possível (ou seja, devolver o controlo ao utilizador sem esperar que a operação termine). Por exemplo, estas operações incluem a maioria das operações de introdução de dados e o processamento de eventos locais.</p>
+                <nav>
+                    <a href="/pt/compare?id=24">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-polymorphism-and-aggregations" class="any_complexity">
+            <div class="inner">
+                <h2>Polimorfismo e agregações</h2>
+                <p>A plataforma suporta herança (incluindo herança múltipla) e polimorfismo (também aqui incluindo polimorfismo múltiplo). E, se por qualquer razão a herança não lhe bastar, a plataforma oferece ainda um mecanismo de agregações que, juntamente com a herança, permite implementar praticamente qualquer lógica polimórfica.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Classes/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Inheritance_and_aggregation/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=25">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-wysiwyg" class="extend_the_system">
+            <div class="inner">
+                <h2>WYSIWYG</h2>
+                <p>A plataforma oferece muitas funcionalidades WYSIWYG logo à partida. Por exemplo, o utilizador pode editar quaisquer dados que vê, fazê-lo de uma só vez para todos os objetos visíveis (edição em massa), copiar e colar (incluindo, por exemplo, a partir do Excel), combinar / anular / guardar as alterações feitas e fazer muitas outras coisas a que está habituado no Excel.</p>
+                <nav>
+                    <a href="/pt/compare?id=26">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-internationalization" class="scale_the_system">
+            <div class="inner">
+                <h2>Internacionalização</h2>
+                <p>Em qualquer literal de string (por exemplo, a legenda de um elemento ou uma constante de string), a plataforma permite usar identificadores (entre chavetas) aos quais pode depois atribuir textos diferentes para idiomas diferentes. Assim, quando se acede a esse literal, a plataforma localiza-o automaticamente de acordo com as definições de idioma do utilizador cujas ações deram origem a esse acesso.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Internationalization/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Internationalization/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=27">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-retroactive-changes" class="any_amount_of_data extend_the_system">
+            <div class="inner">
+                <h2>Alterações retroativas</h2>
+                <p>A plataforma permite aos utilizadores alterar quaisquer dados introduzidos anteriormente (por exemplo, para corrigir erros de introdução) e atualiza apenas os dados que é realmente necessário atualizar, sem milhares de operações de estorno relacionadas, longos relançamentos nem bloqueios globais da base de dados. Além disso, a plataforma permite a edição simultânea dos mesmos dados (por exemplo, do mesmo documento), o que pode ser crítico quando há muitos dados ou é preciso introduzi-los muito depressa.</p>
+                <nav>
+                    <a href="/pt/compare?id=28">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-advances-tools-for-administrators" class="any_amount_of_data manage_the_system">
+            <div class="inner">
+                <h2>Ferramentas de administração avançadas</h2>
+                <p>A plataforma oferece um conjunto completo de ferramentas de administração: interpretador — executa código lsFusion; monitor de processos — obtém informações sobre os processos em curso (como a hora de início da chamada, a pilha de chamadas, o utilizador, etc.); agendador — executa ações em momentos definidos (incluindo periodicamente); profiler — mede o desempenho de todas as ações executadas para todos os utilizadores ou para utilizadores específicos (constrói um grafo de chamadas, mostra a repartição do tempo entre o servidor de aplicações e o servidor de base de dados, etc.); chat — para notificações internas e comunicação com os utilizadores no sistema; e inúmeros logs — de ligações, de erros, etc.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Management/" target="_blank">Documentação</a>
+                    <a href="/pt/compare?id=29">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-advanced-interactive-uis" class="extend_the_system">
+            <div class="inner">
+                <h2>Interfaces interativas avançadas</h2>
+                <p>Na interação com o utilizador, a plataforma pode apresentar quaisquer dados não só como objetos individuais e listas, mas também como árvores, tanto planas («aninhadas») como recursivas (por exemplo, classificadores). Além disso, se houver demasiada informação, a plataforma permite agrupar vários blocos do formulário em pastas (separadores) e em contentores com nome que podem ser recolhidos. Neste caso, quando os dados não estão visíveis para o utilizador, não são lidos/calculados (por exemplo, todas as listas são dinâmicas por defeito, ou seja, inicialmente é lido apenas um número limitado de objetos e os restantes são lidos à medida que o objeto atual da tabela muda).</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Interactive_view/" target="_blank">Documentação</a>
+                    <a href="https://docs.lsfusion.org/How-to_Interactive_forms/" target="_blank">Guias</a>
+                    <a href="/pt/compare?id=30">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-security-policy" class="scale_the_system">
+            <div class="inner">
+                <h2>Política de segurança</h2>
+                <p>Uma política de segurança flexível permite definir restrições de acesso aos dados tanto ao nível dos formulários como ao nível de ações / indicadores específicos. Nesse caso, o utilizador não só não verá esses dados, como nem sequer saberá que existem.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/Security_policy/" target="_blank">Documentação</a>
+                    <a href="/pt/compare?id=31">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-open-source-code" class="communicate_with_the_system">
+            <div class="inner">
+                <h2>Código aberto</h2>
+                <p>O código aberto da plataforma e do IDE permite aos programadores estudar o comportamento da plataforma por dentro, criar pull requests ou compilações próprias, bem como licenciar as soluções desenvolvidas para utilização em ambientes com requisitos de segurança rigorosos.</p>
+                <nav>
+                    <a href="https://github.com/lsFusion" target="_blank">GitHub</a>
+                    <a href="/pt/plataforma-low-code">Low-code code-first</a>
+                    <a href="/pt/compare?id=32">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-deep-user-customization" class="extend_the_system">
+            <div class="inner">
+                <h2>Personalização avançada pelo utilizador</h2>
+                <p>Os utilizadores podem personalizar qualquer formulário, por exemplo, adicionar filtros e regras de ordenação próprios e adicionar / remover / reordenar colunas. Além disso, em qualquer formulário, o utilizador pode fazer análises básicas: agrupar os dados que vê, calcular somas / máximos e outros agregados. Para além das definições da interface, os utilizadores podem também adicionar registo de alterações, controlo de preenchimento, notificações sobre alterações de quaisquer dados (incluindo os calculados), etc.</p>
+                <nav>
+                    <a href="https://docs.lsfusion.org/User_interface/" target="_blank">Documentação</a>
+                    <a href="/pt/compare?id=33">Comparar</a>
+                </nav>
+            </div>
+        </li>
+        <li id="feature-free-license" class="own_the_system">
+            <div class="inner">
+                <h2>Licença livre</h2>
+                <p>A plataforma é distribuída sob a licença LGPL v3, que permite usar, distribuir e modificar livremente a plataforma como quiser.</p>
+                <nav>
+                    <a href="https://opensource.org/licenses/lgpl-3.0.html" target="_blank">Texto</a>
+                    <a href="/pt/compare?id=34">Comparar</a>
+                </nav>
+            </div>
+        </li>
+    </ul>
+
+    <nav id="features-nav" style="display: none;">
+        <strong>Qualquer complexidade</strong>
+        <span class="close" title="Clique para limpar o filtro">Fechar</span>
+        <a href="/pt/" onclick="window.history.back(); return false;" class="back" title="Clique para voltar">Voltar</a><br /><br />
+
+        <span class="prev disabled" title="Ver a funcionalidade anterior">&lt;</span>
+        <em><span>1</span>/4</em>
+        <span class="next" title="Ver a funcionalidade seguinte">&gt;</span>
+    </nav>
+
+</div>
+
+<footer>
+    <div class="inner">
+        <nav>
+            <ul>
+                <li><h3>Experimentar</h3></li>
+                <li><a href="/pt/try">Online</a></li>
+                <li><a href="https://docs.lsfusion.org/Development_auto/" target="_blank">Offline</a></li>
+            </ul>
+            <ul>
+                <li><h3>Aprender</h3></li>
+                <li><a href="https://docs.lsfusion.org/Paradigm/" target="_blank">Paradigma</a></li>
+                <li><a href="https://docs.lsfusion.org/Examples/" target="_blank">Exemplos</a></li>
+                <li><a href="https://www.youtube.com/playlist?list=PL8FG-RmfUn1Oc30Vaw1Em3DeSzV5ElQ43" target="_blank">Tutoriais em vídeo</a></li>
+            </ul>
+            <ul>
+                <li><h3>Instalar</h3></li>
+                <li><a href="https://docs.lsfusion.org/Execution_auto/" target="_blank">Automati­camente</a></li>
+                <li><a href="https://docs.lsfusion.org/Execution_manual/" target="_blank">Manualmente</a></li>
+            </ul>
+            <ul>
+                <li><h3>Plataforma</h3></li>
+                <li><a href="/pt/plataforma-de-desenvolvimento-erp">Plataforma ERP</a></li>
+                <li><a href="/pt/plataforma-low-code">Plataforma low-code</a></li>
+                <li><a href="/pt/plataforma-preparada-para-ia">Preparada para IA</a></li>
+                <li><a href="/pt/plataforma-de-desenvolvimento-de-aplicacoes-web">Aplicações web</a></li>
+            </ul>
+            <ul>
+                <li><h3>Soluções</h3></li>
+                <li><a href="https://mycompany.lsfusion.org/pt/" target="_blank">MyCompany</a></li>
+                <li><a href="https://lsfusion-erp.com/" target="_blank">lsFusion ERP</a></li>
+                <li><a href="https://lsfusion-erp.com/modules.html#wms" target="_blank">LSF WMS</a></li>
+                <li><a href="/pt/solutions">Mais soluções</a></li>
+            </ul>
+            <ul class="social">
+                <li><h3>Redes sociais</h3></li>
+                <li class="git"><a href="https://github.com/lsfusion" target="_blank">Github</a></li>
+                <li class="blog"><a href="https://habr.com/en/company/lsfusion/blog/" target="_blank">Blogue</a></li>
+                <li class="ln"><a href="https://www.linkedin.com/company/lsfusion/" target="_blank">LinkedIn</a></li>
+            </ul>
+            <ul class="community">
+                <li><h3>Comunidade</h3></li>
+                <li class="tel"><a href="https://t.me/lsfusion_official" target="_blank">Telegram</a></li>
+                <li class="git"><a href="https://github.com/lsfusion/platform/issues" target="_blank">Github Issues</a></li>
+                <li class="sl"><a href="https://join.slack.com/t/lsfusion/shared_invite/zt-2klihpl2q-h6ol~nDRPky~O1uHC14Dwg" target="_blank">Slack</a></li>
+                <li class="st"><a href="https://stackoverflow.com/questions/tagged/lsfusion" target="_blank">StackOverflow</a></li>
+                <li class="em"><a href="mailto:info@lsfusion.org">Email</a></li>
+            </ul>
+        </nav>
+        <div id="absfooter">
+            <p id="copyright">&copy; <script>document.write((new Date()).getFullYear())</script> lsFusion Foundation</p>
+            <ul><li><a href="mailto:info@lsfusion.org">Comunicar um erro</a></li></ul>
+        </div>
+    </div>
+</footer>
+
+<script
+        src="https://code.jquery.com/jquery-2.2.4.min.js"
+        integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
+        crossorigin="anonymous"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
