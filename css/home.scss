@@ -80,6 +80,13 @@
           }
         }
       }
+      // the same on every non-English homepage: translated labels are as long as the Russian ones
+      html:not([lang|="en"]) & a{
+        @media (min-width: 480px) {
+          padding-right: 30px;
+          padding-left: 30px;
+        }
+      }
       @media (min-width: 481px) {
         display: flex;
         flex-direction: row;
